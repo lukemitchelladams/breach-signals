@@ -3045,7 +3045,7 @@
   "domain": "",
   "via": "not found",
   "org": "The Research Foundation for Mental Health, Inc.",
-  "ts": "2026-10-29"
+  "ts": "2026-11-29"
  },
  "metro tulsa foot ankle specialist": {
   "domain": "tulsafoot.com",
@@ -3069,7 +3069,7 @@
   "domain": "",
   "via": "not found",
   "org": "CodeSecure Inc.",
-  "ts": "2026-10-29"
+  "ts": "2026-11-29"
  },
  "troutman pepper locke llp": {
   "domain": "troutman.com",
@@ -3081,7 +3081,7 @@
   "domain": "",
   "via": "not found",
   "org": "Hitec Group USA",
-  "ts": "2026-10-29"
+  "ts": "2026-11-29"
  },
  "baker mckenzie llp": {
   "domain": "bakermckenzie.com",
@@ -5710,5 +5710,17 @@
   "via": "not found",
   "org": "Samlut and Company, P.A.",
   "ts": "2026-11-28"
+ },
+ "garcia law": {
+  "domain": "garcialaw.com",
+  "via": "clearbit",
+  "org": "Garcia Law, LLC",
+  "ts": "2026-11-29"
+ },
+ "gibson hill p c law firm": {
+  "domain": "gibson.com",
+  "via": "clearbit",
+  "org": "Gibson Hill, P.C. law firm",
+  "ts": "2026-11-29"
  }
 }
