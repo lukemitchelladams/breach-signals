@@ -1146,5 +1146,25 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43699.pdf": {
   "excerpt": "On or around January 25, 2026, Telecare discovered unusual activity involving its digital environment. We promptly responded and launched an investigation to confirm the nature and scope of the incident with the assistance of third-party cybersecurity experts. After extensive electronic discovery, which was completed on September 4, 2026, it was determined that your personal information was present in the impacted data set. We immediately took steps to notify you as soon as the investigation was completed.",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Osaic%20-%20California%20Notification.pdf": {
+  "excerpt": "On November 9, 2026, Osaic found evidence of a potential incident involving unauthorized access. In response, we immediately took steps to investigate the incident, protect our systems, and engage external, third-party cybersecurity professionals for assistance. Through our investigation, on November 11, 2026, we found evidence of unauthorized access to certain client data. The forensic investigation has determined that an unauthorized party accessed the Osaic systems involved between November 1, 2026, and November 9, 2026, and accessed certain data accessible through these systems. The system",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Notice%20of%20Data%20Event%20-%20Anson%20-%20CA_0.pdf": {
+  "excerpt": "On October 9, 2026, AJC became aware of suspicious activity within our computer network. We immediately took steps to secure our systems and launched an investigation into the nature and scope of the activity. The investigation determined that an unauthorized actor accessed certain AJC systems and certain files within those systems may have been access or copied. AJC therefore undertook a comprehensive and time-intensive review of the potentially involved data to determine what information was affected, and to whom that information related. Those efforts were recently completed, and AJC is not",
+  "domain": "anningjohnson.com"
+ },
+ "https://oag.ca.gov/system/files/WSFS%20%28Mercadien%29%20Adult%20CA%20CM%20%28SSN%2C%20Acct%29.pdf": {
+  "excerpt": "On November 7, 2025, we discovered a data security incident. In response, we took steps to help contain the incident and commenced an investigation. We determined that between September 17, 2025, and October 9, 2025, an unauthorized actor obtained certain files from our network.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/California%20AG%20Notice%20Letter_0_Redacted.pdf": {
+  "excerpt": "",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf": {
+  "excerpt": " 201862783.v3-11/25/26 November 27, 2026 – 700Credit is posting this notice to inform you about a cyber incident that may affect the security of personal information of our dealership clients' customers. We take the privacy of the information entrusted to it seriously, and it is important to us that you and the communities we serve are made fully aware of this recent security incident. WHAT HAPPENED? On Wednesday, October 28, 2026, 700Credit discovered unusual activity within our proprietary web",
+  "domain": ""
  }
 }
