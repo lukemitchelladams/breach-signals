@@ -5890,5 +5890,311 @@
   "via": "clearbit",
   "org": "Barclays Bank",
   "ts": "2026-12-01"
+ },
+ "ocean state job lot": {
+  "domain": "oceanstatejoblot.com",
+  "via": "clearbit",
+  "org": "Ocean State Job Lot",
+  "ts": "2026-12-02"
+ },
+ "credit acceptance": {
+  "domain": "creditacceptance.com",
+  "via": "clearbit",
+  "org": "Credit Acceptance Corporation",
+  "ts": "2026-12-02"
+ },
+ "ultra clean holdings": {
+  "domain": "uct.com",
+  "via": "clearbit",
+  "org": "Ultra Clean Holdings, Inc.",
+  "ts": "2026-12-02"
+ },
+ "noble capital markets": {
+  "domain": "noblecapitalmarkets.com",
+  "via": "clearbit",
+  "org": "Noble Capital Markets",
+  "ts": "2026-12-02"
+ },
+ "omni insurance": {
+  "domain": "omnitruckinsurance.com",
+  "via": "clearbit",
+  "org": "Omni Insurance Company",
+  "ts": "2026-12-02"
+ },
+ "wcg clinical research services": {
+  "domain": "wcgclinical.com",
+  "via": "clearbit",
+  "org": "WCG Clinical Research Services, Inc.",
+  "ts": "2026-12-02"
+ },
+ "mertin financial": {
+  "domain": "",
+  "via": "not found",
+  "org": "Mertin Financial",
+  "ts": "2026-12-02"
+ },
+ "your cfo advisory group": {
+  "domain": "yourcfoonline.com",
+  "via": "clearbit",
+  "org": "Your CFO Advisory Group",
+  "ts": "2026-12-02"
+ },
+ "brinet financial": {
+  "domain": "brinet.com",
+  "via": "clearbit",
+  "org": "Brinet Financial",
+  "ts": "2026-12-02"
+ },
+ "american eagle outfitters": {
+  "domain": "ae.com",
+  "via": "clearbit",
+  "org": "American Eagle Outfitters, Inc.",
+  "ts": "2026-12-02"
+ },
+ "axsome therapeutics": {
+  "domain": "axsome.com",
+  "via": "clearbit",
+  "org": "Axsome Therapeutics, Inc.",
+  "ts": "2026-12-02"
+ },
+ "glaukos": {
+  "domain": "glaukos.com",
+  "via": "clearbit",
+  "org": "Glaukos Corporation",
+  "ts": "2026-12-02"
+ },
+ "natera": {
+  "domain": "natera.com",
+  "via": "clearbit",
+  "org": "Natera, Inc.",
+  "ts": "2026-12-02"
+ },
+ "henry schein": {
+  "domain": "henryschein.com",
+  "via": "clearbit",
+  "org": "Henry Schein, Inc.",
+  "ts": "2026-12-02"
+ },
+ "hoffman": {
+  "domain": "",
+  "via": "not found",
+  "org": "The Hoffman Company",
+  "ts": "2026-12-02"
+ },
+ "mimedx group": {
+  "domain": "",
+  "via": "not found",
+  "org": "MiMedx Group, Inc.",
+  "ts": "2026-12-02"
+ },
+ "myriad": {
+  "domain": "myriadpro.com",
+  "via": "clearbit",
+  "org": "Myriad",
+  "ts": "2026-12-02"
+ },
+ "waters": {
+  "domain": "waters.com",
+  "via": "clearbit",
+  "org": "Waters Corporation",
+  "ts": "2026-12-02"
+ },
+ "axsome": {
+  "domain": "",
+  "via": "not found",
+  "org": "Axsome",
+  "ts": "2026-12-02"
+ },
+ "mimedx": {
+  "domain": "",
+  "via": "not found",
+  "org": "MiMedx",
+  "ts": "2026-12-02"
+ },
+ "shook hardy bacon": {
+  "domain": "shb.com",
+  "via": "clearbit",
+  "org": "Shook, Hardy & Bacon",
+  "ts": "2026-12-02"
+ },
+ "313": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #313",
+  "ts": "2026-12-02"
+ },
+ "312": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #312",
+  "ts": "2026-12-02"
+ },
+ "311": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #311",
+  "ts": "2026-12-02"
+ },
+ "310": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #310",
+  "ts": "2026-12-02"
+ },
+ "309": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #309",
+  "ts": "2026-12-02"
+ },
+ "305": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #305",
+  "ts": "2026-12-02"
+ },
+ "304": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #304",
+  "ts": "2026-12-02"
+ },
+ "303": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #303",
+  "ts": "2026-12-02"
+ },
+ "301": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #301",
+  "ts": "2026-12-02"
+ },
+ "accenture": {
+  "domain": "accenture.com",
+  "via": "clearbit",
+  "org": "Accenture",
+  "ts": "2026-12-02"
+ },
+ "wvu medicine": {
+  "domain": "wvumedicine.org",
+  "via": "clearbit",
+  "org": "WVU Medicine",
+  "ts": "2026-12-02"
+ },
+ "300": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #300",
+  "ts": "2026-12-02"
+ },
+ "299": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #299",
+  "ts": "2026-12-02"
+ },
+ "298": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #298",
+  "ts": "2026-12-02"
+ },
+ "297": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #297",
+  "ts": "2026-12-02"
+ },
+ "296": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #296",
+  "ts": "2026-12-02"
+ },
+ "294": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #294",
+  "ts": "2026-12-02"
+ },
+ "293": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #293",
+  "ts": "2026-12-02"
+ },
+ "292": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #292",
+  "ts": "2026-12-02"
+ },
+ "291": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #291",
+  "ts": "2026-12-02"
+ },
+ "290": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #290",
+  "ts": "2026-12-02"
+ },
+ "289": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #289",
+  "ts": "2026-12-02"
+ },
+ "ibuypower": {
+  "domain": "ibuypower.com",
+  "via": "clearbit",
+  "org": "iBUYPOWER",
+  "ts": "2026-12-02"
+ },
+ "288": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #288",
+  "ts": "2026-12-02"
+ },
+ "costco wholesale": {
+  "domain": "costco.com",
+  "via": "clearbit",
+  "org": "Costco Wholesale Corporation",
+  "ts": "2026-12-02"
+ },
+ "master chemical": {
+  "domain": "",
+  "via": "not found",
+  "org": "Master Chemical",
+  "ts": "2026-12-02"
+ },
+ "easterseals iowa": {
+  "domain": "iowaat.org",
+  "via": "clearbit",
+  "org": "Easterseals Iowa",
+  "ts": "2026-12-02"
+ },
+ "gaytan leevan": {
+  "domain": "gaytanleevancpa.com",
+  "via": "clearbit",
+  "org": "Gaytan & Leevan",
+  "ts": "2026-12-02"
+ },
+ "insite productions": {
+  "domain": "",
+  "via": "not found",
+  "org": "Insite Productions",
+  "ts": "2026-12-02"
+ },
+ "raise bottom": {
+  "domain": "",
+  "via": "not found",
+  "org": "Raise the Bottom",
+  "ts": "2026-12-02"
  }
 }

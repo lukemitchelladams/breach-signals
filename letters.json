@@ -1166,5 +1166,9 @@
  "https://oag.ca.gov/system/files/700Credit%20Substitute%20Notice%20FINAL%20V3%2011_25_26%20%286%29.pdf": {
   "excerpt": " 201862783.v3-11/25/26 November 27, 2026 – 700Credit is posting this notice to inform you about a cyber incident that may affect the security of personal information of our dealership clients' customers. We take the privacy of the information entrusted to it seriously, and it is important to us that you and the communities we serve are made fully aware of this recent security incident. WHAT HAPPENED? On Wednesday, October 28, 2026, 700Credit discovered unusual activity within our proprietary web",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/L01%20-%20General.pdf": {
+  "excerpt": "Between July 16, 2026 and July 23, 2026, a small number of employees fell victim to a convincing social engineering scheme in which an unauthorized party impersonated a legitimate IT Help Desk employee at UCT to deceive those targeted. UCT promptly isolated their user accounts and initiated an investigation with the assistance of third- party cybersecurity experts. The investigation determined that the unauthorized actor gained access to certain data. UCT then conducted a comprehensive review of the affected data, with the assistance of third-party data review experts, to determine whether the",
+  "domain": ""
  }
 }
