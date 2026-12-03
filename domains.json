@@ -3249,13 +3249,13 @@
   "domain": "",
   "via": "not found",
   "org": "Baanx US Corp.",
-  "ts": "2026-11-02"
+  "ts": "2026-12-03"
  },
  "nch": {
   "domain": "",
   "via": "not found",
   "org": "NCH Corporation",
-  "ts": "2026-11-02"
+  "ts": "2026-12-03"
  },
  "central ohio primary care physicians": {
   "domain": "copcp.com",
@@ -3267,7 +3267,7 @@
   "domain": "",
   "via": "not found",
   "org": "HCA Healthcare, Inc.",
-  "ts": "2026-11-02"
+  "ts": "2026-12-03"
  },
  "el camino health": {
   "domain": "elcaminohealth.org",
@@ -3291,7 +3291,7 @@
   "domain": "",
   "via": "not found",
   "org": "VT Department of Labor",
-  "ts": "2026-11-02"
+  "ts": "2026-12-03"
  },
  "blossom bh opco": {
   "domain": "blossom.co",
@@ -6196,5 +6196,89 @@
   "via": "not found",
   "org": "Raise the Bottom",
   "ts": "2026-12-02"
+ },
+ "e dating for free": {
+  "domain": "edatingforfree.com",
+  "via": "clearbit",
+  "org": "E Dating For Free, Inc.",
+  "ts": "2026-12-03"
+ },
+ "saia transportation logistics": {
+  "domain": "",
+  "via": "not found",
+  "org": "Saia Transportation/logistics",
+  "ts": "2026-12-03"
+ },
+ "delta air lines": {
+  "domain": "delta.com",
+  "via": "clearbit",
+  "org": "Delta Air Lines, Inc.",
+  "ts": "2026-12-03"
+ },
+ "hilton hotels resorts": {
+  "domain": "mencanplantravel.com",
+  "via": "clearbit",
+  "org": "Hilton Hotels & Resorts",
+  "ts": "2026-12-03"
+ },
+ "vail resorts": {
+  "domain": "vailresortscareers.com",
+  "via": "clearbit",
+  "org": "Vail Resorts, Inc.",
+  "ts": "2026-12-03"
+ },
+ "texas roadhouse": {
+  "domain": "texasroadhouse.com",
+  "via": "clearbit",
+  "org": "Texas Roadhouse",
+  "ts": "2026-12-03"
+ },
+ "printersplus": {
+  "domain": "printersplus.net",
+  "via": "clearbit",
+  "org": "PrintersPlus",
+  "ts": "2026-12-03"
+ },
+ "regional cardiology associates": {
+  "domain": "",
+  "via": "not found",
+  "org": "Regional Cardiology Associates",
+  "ts": "2026-12-03"
+ },
+ "mclane": {
+  "domain": "mclaneco.com",
+  "via": "clearbit",
+  "org": "McLane",
+  "ts": "2026-12-03"
+ },
+ "kramer green": {
+  "domain": "kramergreen.com",
+  "via": "clearbit",
+  "org": "Kramer Green",
+  "ts": "2026-12-03"
+ },
+ "cox automotive": {
+  "domain": "",
+  "via": "not found",
+  "org": "Cox Automotive",
+  "ts": "2026-12-03"
+ },
+ "hotaling insurance services": {
+  "domain": "hotalinginsurance.com",
+  "via": "clearbit",
+  "org": "Hotaling Insurance Services",
+  "ts": "2026-12-03"
+ },
+ "cibc bank": {
+  "domain": "",
+  "via": "not found",
+  "org": "CIBC Bank",
+  "ts": "2026-12-03"
+ },
+ "consilio": {
+  "domain": "ajansconsilio.com",
+  "via": "clearbit",
+  "org": "Consilio",
+  "ts": "2026-12-03"
  }
 }
