@@ -1170,5 +1170,57 @@
  "https://oag.ca.gov/system/files/L01%20-%20General.pdf": {
   "excerpt": "Between July 16, 2026 and July 23, 2026, a small number of employees fell victim to a convincing social engineering scheme in which an unauthorized party impersonated a legitimate IT Help Desk employee at UCT to deceive those targeted. UCT promptly isolated their user accounts and initiated an investigation with the assistance of third- party cybersecurity experts. The investigation determined that the unauthorized actor gained access to certain data. UCT then conducted a comprehensive review of the affected data, with the assistance of third-party data review experts, to determine whether the",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/ChristianDatingForFreeNoticeofDataBreach.pdf": {
+  "excerpt": "On November 7, 2026, we discovered that an unauthorized person had gained access to our website servers. Our investigation found that this person copied a limited portion of our member data. The earliest activity we can see was on October 31, 2026, and further activity took place on November 6 and 7, 2026. We are still investigating how the person first got in.",
+  "domain": "christiandatingforfree.com"
+ },
+ "https://oag.ca.gov/system/files/Regulatory%20Notice%20Letter_Dorsata_CA_12_2_0.pdf": {
+  "excerpt": "On August 12, 2026, we received a notice that the Metabase business intelligence software we use contained a security vulnerability. We immediately patched the software and began an investigation with the assistance of third-party cybersecurity experts. Our investigation determined the Metabase security vulnerability allowed unauthorized access to our database platform from August 10, 2026, to August 12, 2026. We reviewed the data involved in the incident and advised your healthcare provider that your protected health information was contained within the affected data. Your healthcare provider",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/FAT%20Brands%20-%20California%20Notification.pdf": {
+  "excerpt": "In April 2026, the Company experienced an incident involving unauthorized access to portions of its computer network. The incident involved systems operated by the Company before it sold its restaurant brands in June 2026. Upon discovering the incident, the Company took measures to secure its network and launched an investigation with help from outside cybersecurity experts. Through this investigation, the Company determined that an unauthorized person gained access to its network between April 10 and 14, 2026 and took certain files.",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43554.pdf": {
+  "excerpt": "On August 3, 2026, Hippo identified suspicious activity involving its online auto insurance quote tool. Hippo immediately took steps to investigate and secure its systems. Assisted by third-party cybersecurity experts, Hippo identified activity consistent with the abuse of its quote tool by unidentified actors. The investigation determined that the unauthorized actors submitted information through the quote tool and may have been able to view personal information returned by the tool's pre-fill functionality between January 30, 2025, and August 11, 2026, when Hippo fully remediated the issue.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Onbe%20Individual%20Notice%20-%202026.12.02.pdf": {
+  "excerpt": "On October 25, 2026, we became aware of potential unauthorized activity within one of Onbe's platforms. Upon discovery, we took the affected platform offline the same day, launched an investigation with the support of an independent incident response firm, and took steps to prevent further unauthorized activity. Through the investigation, Onbe determined on November 2, 2026 that the unauthorized party may have accessed your personal information. At this time, we are not aware of any actual or attempted misuse of your information as a result of this incident. What information may have been invo",
+  "domain": "onbe.com"
+ },
+ "https://oag.ca.gov/system/files/2026%20Data%20Breach%20Notification%20Letter.pdf": {
+  "excerpt": "On October 23, 2026, the third-party provider we use to store our contact and donation records told us it had found a vulnerability in one of its platform integrations. Our Jewish Federation uses that integration and that was when we first learned of the issue. At that time, the provider had not confirmed whether anyone had accessed any information, so we did not know whether our records were affected. When the vulnerability was discovered, the vendor acted immediately to shut down the integration, deploy a fix for the vulnerability, and replace all access credentials. It also brought in an in",
+  "domain": "jewishsgpv.org"
+ },
+ "https://oag.ca.gov/system/files/Adult1_Redacted_40575726v1.pdf": {
+  "excerpt": " This letter also provides other precautionary measures you can take to protect your personal information, including placing a fraud alert and/or security freeze on your credit files, and/or obtaining a free credit report. Additionally, you should always remain vigilant in reviewing your financial account statements and credit reports for fraudulent or irregular activity on a regular basis. For More Information. We are committed to maintaining the privacy of personal information in our possessio",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Enerflo_Sample_Notice_California.pdf": {
+  "excerpt": "On October 20, 2026, Enerflo determined that personal information may have been impacted as the result of unauthorized access to Enerflo databases through a vulnerability in a third-party reporting tool that Enerflo uses. The unauthorized access occurred on September 2, 2026, and was first detected on or about September 9, 2026. Upon learning of the incident, we promptly retained cybersecurity experts to secure our systems and to perform an investigation to determine whether sensitive information was impacted. Individuals are being notified based on the results of this analysis.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/7-Eleven%20-%20California%20Notification.pdf": {
+  "excerpt": "We discovered that on April 8, 2026, an unauthorized third party gained access to certain 7-Eleven systems used to store franchisee documents. We take the security of your personal information very seriously and immediately launched an investigation in order to assess the affected documents and bring this to your attention. We also wanted to apologize for any inconvenience this may cause you.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/2RedBeansSampleBreachNotice.pdf": {
+  "excerpt": "On November 5, 2026, we found and stopped unauthorized access to one of our internal systems. Some member information was copied before we closed the access. Member passwords and payment information were not affected, and messages were not accessed. You don't need to change your password. Please be careful with anyone who asks you for money, or who contacts you claiming to be from 2RedBeans. We will never ask for your password or verification codes. For full details, including what information was involved and answers to common questions: blogs.2redbeans.com/en/2026-11-data-breach-notice Quest",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Notification%20of%20Data%20Breach_1.pdf": {
+  "excerpt": "On August 26, 2026, CSEA discovered a cybersecurity incident involving its computer and data systems. CSEA took effected systems offline, notified law enforcement, and began an investigation. As part of the investigation CSEA retained a cybersecurity firm to conduct a full analysis of all systems and possible data breaches. On November 17, 2026 CSEA received the final investigative report which confirmed that some data was breached.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/CIBC_Individual%20Notification%20Sample.pdf": {
+  "excerpt": "On October 9, 2026, we discovered that a file containing your personal information had been uploaded to an external online storage site by a former CIBC employee, who had access to the file as part of their job responsibilities. We immediately launched an investigation and initiated response protocols, including ensuring that the file was removed from the storage site. We are monitoring CIBC accounts and have not identified any unusual activity related to this issue.",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44182.pdf": {
+  "excerpt": "On November 25, 2026, GFM is mailing notification letters to the Washington residents via U.S. First-Class mail. A sample copy of the notification letter template is enclosed. GFM has set up a dedicated hotline to answer questions that the residents may have. To help prevent something like this from happening again, GFM has taken steps to enhance its existing security measures. Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more abou",
+  "domain": ""
  }
 }
