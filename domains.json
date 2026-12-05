@@ -6454,5 +6454,59 @@
   "via": "not found",
   "org": "Cielo",
   "ts": "2026-12-04"
+ },
+ "dreamhost": {
+  "domain": "dreamhost.com",
+  "via": "clearbit",
+  "org": "DreamHost, LLC",
+  "ts": "2026-12-05"
+ },
+ "maritz holdings": {
+  "domain": "maritz.com",
+  "via": "clearbit",
+  "org": "Maritz Holdings, Inc.",
+  "ts": "2026-12-05"
+ },
+ "cotton incorporated": {
+  "domain": "cottonon.com",
+  "via": "clearbit",
+  "org": "Cotton Incorporated",
+  "ts": "2026-12-05"
+ },
+ "leware construction of florida": {
+  "domain": "lewarecc.com",
+  "via": "clearbit",
+  "org": "Leware Construction Company of Florida",
+  "ts": "2026-12-05"
+ },
+ "certificate retrieval system nexent innovations": {
+  "domain": "",
+  "via": "not found",
+  "org": "Certificate Retrieval System | Nexent Innovations",
+  "ts": "2026-12-05"
+ },
+ "consolidated electrical distributors": {
+  "domain": "cedjoplin.com",
+  "via": "clearbit",
+  "org": "Consolidated Electrical Distributors",
+  "ts": "2026-12-05"
+ },
+ "infor": {
+  "domain": "infor.com",
+  "via": "clearbit",
+  "org": "Infor",
+  "ts": "2026-12-05"
+ },
+ "maritz": {
+  "domain": "maritz.com",
+  "via": "clearbit",
+  "org": "Maritz",
+  "ts": "2026-12-05"
+ },
+ "vandalia rental": {
+  "domain": "vandaliarental.com",
+  "via": "clearbit",
+  "org": "Vandalia Rental",
+  "ts": "2026-12-05"
  }
 }

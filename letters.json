@@ -1222,5 +1222,13 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44182.pdf": {
   "excerpt": "On November 25, 2026, GFM is mailing notification letters to the Washington residents via U.S. First-Class mail. A sample copy of the notification letter template is enclosed. GFM has set up a dedicated hotline to answer questions that the residents may have. To help prevent something like this from happening again, GFM has taken steps to enhance its existing security measures. Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more abou",
   "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43628.pdf": {
+  "excerpt": "On or about October 23, 2026, DreamHost observed anomalous activity on its customer-facing web- hosted mail and FTP servers. Upon initial investigation, DreamHost discovered that an unknown malicious actor had accessed its systems and had likely obtained access to files containing usernames, passwords, and password decryption key information for at least its FTP and hosted email services. It is also likely that the malicious actor accessed the contents of a small number of mailboxes (currently three customers identified); whether additional contents were accessed is under investigation. The br",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Maritz_Individual%20Notification%20Letter.pdf": {
+  "excerpt": "On October 20, 2026, Maritz became aware that an unauthorized third-party gained access to data from the POEV application system by exploiting an erroneous setting on the public registration page that has since been updated. The setting that created this vulnerability has been corrected and any information you shared after October 12, 2026 is not affected by this incident. Immediately upon learning of the matter, Maritz activated its incident response protocols, and launched an investigation with the support of third-party cybersecurity experts to contain and determine the scope of the breach.",
+  "domain": ""
  }
 }
