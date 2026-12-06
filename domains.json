@@ -3519,7 +3519,7 @@
   "domain": "",
   "via": "not found",
   "org": "Killingly Public Schools",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "yu ming charter school": {
   "domain": "yumingschool.org",
@@ -3531,7 +3531,7 @@
   "domain": "",
   "via": "not found",
   "org": "Hoag Memorial Hospital Presbyterian",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "alation": {
   "domain": "alation.com",
@@ -3549,7 +3549,7 @@
   "domain": "",
   "via": "not found",
   "org": "Byker & Associates, Inc.",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "vanguard group": {
   "domain": "vanguard.com",
@@ -3567,7 +3567,7 @@
   "domain": "",
   "via": "not found",
   "org": "Upland Unified School District",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "center theatre group of los angeles": {
   "domain": "centertheatregroup.org",
@@ -3579,13 +3579,13 @@
   "domain": "",
   "via": "not found",
   "org": "Peninsula Corridor Joint Powers Board",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "hippo analytics": {
   "domain": "",
   "via": "not found",
   "org": "Hippo Analytics Inc.",
-  "ts": "2026-11-05"
+  "ts": "2026-12-06"
  },
  "delta dental of missouri": {
   "domain": "deltadentalmo.com",
@@ -6508,5 +6508,29 @@
   "via": "clearbit",
   "org": "Vandalia Rental",
   "ts": "2026-12-05"
+ },
+ "l": {
+  "domain": "",
+  "via": "not found",
+  "org": "L",
+  "ts": "2026-12-06"
+ },
+ "estes express lines": {
+  "domain": "estes-express.com",
+  "via": "clearbit",
+  "org": "Estes Express Lines",
+  "ts": "2026-12-06"
+ },
+ "unknown united states": {
+  "domain": "",
+  "via": "not found",
+  "org": "UNKNOWN - United States",
+  "ts": "2026-12-06"
+ },
+ "idocket": {
+  "domain": "idocket.com",
+  "via": "clearbit",
+  "org": "iDocket",
+  "ts": "2026-12-06"
  }
 }
