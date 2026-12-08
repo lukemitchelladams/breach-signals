@@ -1230,5 +1230,29 @@
  "https://oag.ca.gov/system/files/Maritz_Individual%20Notification%20Letter.pdf": {
   "excerpt": "On October 20, 2026, Maritz became aware that an unauthorized third-party gained access to data from the POEV application system by exploiting an erroneous setting on the public registration page that has since been updated. The setting that created this vulnerability has been corrected and any information you shared after October 12, 2026 is not affected by this incident. Immediately upon learning of the matter, Maritz activated its incident response protocols, and launched an investigation with the support of third-party cybersecurity experts to contain and determine the scope of the breach.",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Avant%20Email%20%28Dynamic%20Notice%20to%20Individuals%29.pdf": {
+  "excerpt": "On October 27, 2026, we identified an alert which we later learned was evidence that an unauthorized third party accessed data we store by using the credentials of a third-party vendor. We immediately activated our incident response procedures, contained the incident, and worked with leading cybersecurity experts to support our investigation. We have notified law enforcement as well. We believe the earliest date of unauthorized access was April 8, 2026.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Hoag%20Hospital%20-%20Wave%202%20Supplemental%20Regulatory%20Notice%20Letter%20CA%20%2815767652.1%29_0.pdf": {
+  "excerpt": "On October 8, 2026, Hoag Hospital became aware of suspicious activity in our network. We immediately initiated an investigation into the matter and engaged independent forensic experts to assist with the process. As a result of the investigation, we learned that certain files may have been accessed without authorization. Hoag Hospital then engaged an independent team to conduct a comprehensive review of those files. On October 25, 2026, that review determined that some of your personal and/or protected health information may have been contained within the potentially affected data, which is th",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/EXPERIAN_Job62411d02_INFOBLOX_L01_DBM-6284_SAS_1.pdf": {
+  "excerpt": "On November 6, 2026, we began investigating unusual activity affecting a limited portion of our systems. Infoblox immediately activated our incident response procedures and engaged leading cybersecurity experts to support our investigation and containment efforts, determine the scope of the incident, and assess what data may have been involved. Infoblox has also notified law enforcement. The investigation revealed that an unauthorized third party leveraged a compromise of a third-party vendor to copy certain information. The earliest date of unauthorized activity appears to have been October 2",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/SAMPLE%20-%20Notice%20to%20the%20Individuals.pdf": {
+  "excerpt": "On October 21, 2026, a BCC employee inadvertently sent an email with an excel spreadsheet that contained your personal information to a HR administrator who is not employed at County of San Mateo.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Letter%20to%20Patients.pdf": {
+  "excerpt": "On November 5, 2026, we learned that an unauthorized person gained access to an Oroville Hospital email account that contained internal communications containing patient information. It is unknown whether it was a technical hack or a socially engineered attack. The incident took place between November 4, 2026 and November 5, 2026. This notice to you has not been delayed because of a law enforcement investigation.",
+  "domain": "orovillehospital.com"
+ },
+ "https://oag.ca.gov/system/files/Hygiena-%20AOG%20Notice%20of%20Data%20Event%20%28CA%29%20Submission%20on%2012.04.26_0.pdf": {
+  "excerpt": "On October 19, 2026, we became aware of disruption to our computer networks. Immediately upon learning of the incident Hygiena took numerous measures to enhance the security of all our sites and evaluate additional security measures that may be appropriate. We continue to work with cybersecurity professionals, to explore ways of reducing the potential impact of this incident. On November 4, 2026, we confirmed that certain data was taken from our network without authorization. We therefore commenced a detailed review of the files accessed to understand the data potentially involved, whether tho",
+  "domain": "hygiena.com"
  }
 }

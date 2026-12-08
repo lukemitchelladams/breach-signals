@@ -6562,5 +6562,77 @@
   "via": "not found",
   "org": "Company #7 me*****le*****co.***",
   "ts": "2026-12-08"
+ },
+ "avant": {
+  "domain": "avant.com",
+  "via": "clearbit",
+  "org": "Avant, LLC",
+  "ts": "2026-12-08"
+ },
+ "springfield hospital": {
+  "domain": "springfieldhospital.org",
+  "via": "clearbit",
+  "org": "Springfield Hospital",
+  "ts": "2026-12-08"
+ },
+ "infoblox infoblox federal": {
+  "domain": "",
+  "via": "not found",
+  "org": "Infoblox Inc. / Infoblox Federal, Inc.",
+  "ts": "2026-12-08"
+ },
+ "city of mentor oh": {
+  "domain": "",
+  "via": "not found",
+  "org": "City of Mentor, OH",
+  "ts": "2026-12-08"
+ },
+ "self insured services doing business as benefit coordinators": {
+  "domain": "selfinsured.org",
+  "via": "clearbit",
+  "org": "Self Insured Services Company, LLC doing business as Benefit Coordinators Corporation",
+  "ts": "2026-12-08"
+ },
+ "mutual of omaha insurance": {
+  "domain": "mutualofomaha.com",
+  "via": "clearbit",
+  "org": "Mutual of Omaha Insurance Company",
+  "ts": "2026-12-08"
+ },
+ "london london": {
+  "domain": "londonandlondon.com",
+  "via": "clearbit",
+  "org": "London & London",
+  "ts": "2026-12-08"
+ },
+ "town of clarence": {
+  "domain": "",
+  "via": "not found",
+  "org": "Town of Clarence",
+  "ts": "2026-12-08"
+ },
+ "certara": {
+  "domain": "certara.com",
+  "via": "clearbit",
+  "org": "Certara, Inc.",
+  "ts": "2026-12-08"
+ },
+ "climate pros": {
+  "domain": "climateproshvac.com",
+  "via": "clearbit",
+  "org": "Climate Pros",
+  "ts": "2026-12-08"
+ },
+ "acu chiropractic wellness center": {
+  "domain": "acu-chiropractic.com",
+  "via": "clearbit",
+  "org": "Acu-Chiropractic Wellness Center",
+  "ts": "2026-12-08"
+ },
+ "margaret mary health": {
+  "domain": "mmhealth.org",
+  "via": "clearbit",
+  "org": "Margaret Mary Health",
+  "ts": "2026-12-08"
  }
 }
