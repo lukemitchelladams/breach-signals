@@ -3632,8 +3632,8 @@
  "ufp technologies": {
   "domain": "",
   "via": "not found",
-  "org": "UFP technologies",
-  "ts": "2026-11-06"
+  "org": "UFP Technologies Inc.",
+  "ts": "2026-12-08"
  },
  "amplifon usa": {
   "domain": "amplifon.com",
@@ -3729,7 +3729,7 @@
   "domain": "",
   "via": "not found",
   "org": "Nephrology Associates",
-  "ts": "2026-11-07"
+  "ts": "2026-12-08"
  },
  "family implant and dentistry": {
   "domain": "manhattanksdentist.com",
@@ -6532,5 +6532,35 @@
   "via": "clearbit",
   "org": "iDocket",
   "ts": "2026-12-06"
+ },
+ "lafeber": {
+  "domain": "lafeber.com",
+  "via": "clearbit",
+  "org": "Lafeber Company",
+  "ts": "2026-12-08"
+ },
+ "loretto hospital": {
+  "domain": "lorettohospital.org",
+  "via": "clearbit",
+  "org": "Loretto Hospital",
+  "ts": "2026-12-08"
+ },
+ "udo renner associates": {
+  "domain": "udorennerfinancial.com",
+  "via": "clearbit",
+  "org": "Udo Renner & Associates",
+  "ts": "2026-12-08"
+ },
+ "shipmonk": {
+  "domain": "shipmonk.com",
+  "via": "clearbit",
+  "org": "ShipMonk",
+  "ts": "2026-12-08"
+ },
+ "7 me le": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #7 me*****le*****co.***",
+  "ts": "2026-12-08"
  }
 }
