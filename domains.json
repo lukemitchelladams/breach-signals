@@ -3891,7 +3891,7 @@
   "domain": "",
   "via": "not found",
   "org": "The Community College of Beaver County",
-  "ts": "2026-11-09"
+  "ts": "2026-12-10"
  },
  "hollister family dental implant center": {
   "domain": "hollisterco.com",
@@ -3903,7 +3903,7 @@
   "domain": "",
   "via": "not found",
   "org": "Eureka City Schools",
-  "ts": "2026-11-09"
+  "ts": "2026-12-10"
  },
  "enara health": {
   "domain": "enarahealth.com",
@@ -3915,7 +3915,7 @@
   "domain": "",
   "via": "not found",
   "org": "Santa Barbara Endodontics",
-  "ts": "2026-11-09"
+  "ts": "2026-12-10"
  },
  "mueller water products": {
   "domain": "muellerwaterproducts.com",
@@ -3927,7 +3927,7 @@
   "domain": "",
   "via": "not found",
   "org": "Zelenkofske Alexrod, LLC",
-  "ts": "2026-11-09"
+  "ts": "2026-12-10"
  },
  "park dental partners": {
   "domain": "park56dental.com",
@@ -6634,5 +6634,155 @@
   "via": "clearbit",
   "org": "Margaret Mary Health",
   "ts": "2026-12-08"
+ },
+ "workforce business services": {
+  "domain": "gowbs.com",
+  "via": "clearbit",
+  "org": "Workforce Business Services, Inc.",
+  "ts": "2026-12-10"
+ },
+ "storer transportation services": {
+  "domain": "",
+  "via": "not found",
+  "org": "Storer Transportation Services",
+  "ts": "2026-12-10"
+ },
+ "g2 capital advisors": {
+  "domain": "g2capitaladvisors.com",
+  "via": "clearbit",
+  "org": "G2 Capital Advisors, LLC",
+  "ts": "2026-12-10"
+ },
+ "belgrade school district": {
+  "domain": "",
+  "via": "not found",
+  "org": "Belgrade School District",
+  "ts": "2026-12-10"
+ },
+ "gemini group": {
+  "domain": "gemini.com",
+  "via": "clearbit",
+  "org": "Gemini Group, Inc.",
+  "ts": "2026-12-10"
+ },
+ "chico s fas": {
+  "domain": "chicosfas.com",
+  "via": "clearbit",
+  "org": "Chico's FAS, Inc.",
+  "ts": "2026-12-10"
+ },
+ "us dental and medical care": {
+  "domain": "usdentalcare.com",
+  "via": "clearbit",
+  "org": "US Dental and Medical Care",
+  "ts": "2026-12-10"
+ },
+ "anup k deol od ps d b a eye care center of snohomish": {
+  "domain": "",
+  "via": "not found",
+  "org": "Anup K. Deol, OD PS d/b/a Eye Care Center of Snohomish",
+  "ts": "2026-12-10"
+ },
+ "cowlitz county": {
+  "domain": "",
+  "via": "not found",
+  "org": "Cowlitz County",
+  "ts": "2026-12-10"
+ },
+ "city of prosser": {
+  "domain": "",
+  "via": "not found",
+  "org": "City of Prosser",
+  "ts": "2026-12-10"
+ },
+ "carney badley spellman ps": {
+  "domain": "carneybadleyspellman.com",
+  "via": "clearbit",
+  "org": "Carney Badley Spellman, PS",
+  "ts": "2026-12-10"
+ },
+ "kane s furniture": {
+  "domain": "kanesfurniture.com",
+  "via": "clearbit",
+  "org": "Kane's Furniture",
+  "ts": "2026-12-10"
+ },
+ "psychplus": {
+  "domain": "psychplus.com",
+  "via": "clearbit",
+  "org": "PsychPlus",
+  "ts": "2026-12-10"
+ },
+ "golden steps aba": {
+  "domain": "goldenstepsaba.com",
+  "via": "clearbit",
+  "org": "Golden Steps ABA",
+  "ts": "2026-12-10"
+ },
+ "avi spl": {
+  "domain": "",
+  "via": "not found",
+  "org": "AVI-SPL, Inc.",
+  "ts": "2026-12-10"
+ },
+ "radiologie et imagerie m dicale de la capitale": {
+  "domain": "",
+  "via": "not found",
+  "org": "Radiologie et Imagerie médicale de la Capitale",
+  "ts": "2026-12-10"
+ },
+ "tolmar pharmaceuticals": {
+  "domain": "tolmar.com",
+  "via": "clearbit",
+  "org": "Tolmar Pharmaceuticals",
+  "ts": "2026-12-10"
+ },
+ "vestwell": {
+  "domain": "vestwell.com",
+  "via": "clearbit",
+  "org": "Vestwell",
+  "ts": "2026-12-10"
+ },
+ "greater austin merchants association": {
+  "domain": "",
+  "via": "not found",
+  "org": "Greater Austin Merchants Association",
+  "ts": "2026-12-10"
+ },
+ "waianae coast comprehensive health center": {
+  "domain": "wcchc.com",
+  "via": "clearbit",
+  "org": "Waianae Coast Comprehensive Health Center",
+  "ts": "2026-12-10"
+ },
+ "abundant home health": {
+  "domain": "abundanthh.com",
+  "via": "clearbit",
+  "org": "Abundant Home Health",
+  "ts": "2026-12-10"
+ },
+ "ibc bank": {
+  "domain": "",
+  "via": "not found",
+  "org": "IBC Bank",
+  "ts": "2026-12-10"
+ },
+ "pernix group": {
+  "domain": "pernixdesign.com",
+  "via": "clearbit",
+  "org": "Pernix Group",
+  "ts": "2026-12-10"
+ },
+ "pai pharma": {
+  "domain": "paipharma.com",
+  "via": "clearbit",
+  "org": "PAI Pharma",
+  "ts": "2026-12-10"
+ },
+ "infoblox": {
+  "domain": "",
+  "via": "not found",
+  "org": "Infoblox",
+  "ts": "2026-12-10"
  }
 }

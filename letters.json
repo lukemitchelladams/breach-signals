@@ -1254,5 +1254,41 @@
  "https://oag.ca.gov/system/files/Hygiena-%20AOG%20Notice%20of%20Data%20Event%20%28CA%29%20Submission%20on%2012.04.26_0.pdf": {
   "excerpt": "On October 19, 2026, we became aware of disruption to our computer networks. Immediately upon learning of the incident Hygiena took numerous measures to enhance the security of all our sites and evaluate additional security measures that may be appropriate. We continue to work with cybersecurity professionals, to explore ways of reducing the potential impact of this incident. On November 4, 2026, we confirmed that certain data was taken from our network without authorization. We therefore commenced a detailed review of the files accessed to understand the data potentially involved, whether tho",
   "domain": "hygiena.com"
+ },
+ "https://oag.ca.gov/system/files/CA%20AG%20Notice%20Letter%20-%20WBS_0.pdf": {
+  "excerpt": "On September 25, 2026, we experienced a business network disruption. Upon discovery of this incident, we immediately began an internal investigation and thereafter sought to secure and remediate our environment. We promptly engaged a specialized third-party cybersecurity firm to conduct a comprehensive investigation to determine the nature and scope of the incident. On October 16, 2026, the investigation was completed and confirmed that certain files were accessed and acquired by an unauthorized user. Based on these findings, we conducted an extensive and comprehensive review of the impacted f",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Exhibit%20A_18.pdf": {
+  "excerpt": "In July 2026, Storer became aware of suspicious activity within our network environment and launched an investigation to determine the nature and scope of the incident. The investigation determined that between June 28, 2026, and July 7, 2026, an unauthorized actor accessed certain systems within the environment and copied certain files. Although we have no evidence of any identity theft or fraud occurring in connection with this incident, Storer conducted a review of the copied files to confirm the information contained therein, and to whom it relates for purposes of providing this notice. Th",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44244.pdf": {
+  "excerpt": "Giftly has determined that an unauthorized party gained temporary access to data in one of our databases using a vulnerability in third-party software. That software vulnerability allowed the unauthorized party to receive certain information from the database, including dates of birth associated with some Giftly accounts. We determined that the unauthorized activity occurred on or around August 8-9, 2026. We discovered the activity on or around August 10, and determined on or around August 28 that dates of birth were affected.",
+  "domain": "giftly.com"
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44205.pdf": {
+  "excerpt": "On October 29, 2026, an unauthorized person gained remote access to a school computer. We discovered the incident that day and disconnected the computer. Because the person had control of the computer, we cannot rule out that files stored on it were viewed or copied. What we are doing We changed passwords, restricted access to our financial, payroll, and student information accounts, replaced the affected computer, and engaged outside IT specialists to review our systems. We are also strengthening our security procedures. We are offering current and past employees 12 months of complimentary cr",
+  "domain": "northwestmontessori.org"
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44106.pdf": {
+  "excerpt": "On September 2, 2026, USDMC became aware of a ransomware incident affecting certain systems within its network. We immediately launched an internal investigation and took affected hardware offline. After those initial actions, we promptly took steps to respond to the incident and engaged a forensic cybersecurity firm to investigate its nature and scope. On September 25, 2026, we learned from our forensic investigator that the practice management software system and the server that hosted it had been completely encrypted and was unrecoverable. The investigation found no evidence that patient pe",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43200.pdf": {
+  "excerpt": "On August 12, 2026, Eyecare Center of Snohomish detected unauthorized activity involving portions of our network. We promptly engaged outside cybersecurity specialists, secured the environment, and began an investigation. Based on the forensic evidence, we believe an unauthorized actor gained access to a limited number of files in our system on or about July 28, 2026. Eyecare Center of Snohomish then conducted a thorough review to identify the potentially affected files and the information and people involved. On or about September 28, 2026, we confirmed the impacted population and determined ",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43162.pdf": {
+  "excerpt": "On September 29, 2026, an Excel spreadsheet containing County employees' names and NIDs was provided to a public records requester. AŌer receiving the spreadsheet, the requester promptly noƟﬁed the County that the NIDs appeared to be Social Security numbers. The County conﬁrmed on September 30, 2026, that the NIDs were, in fact, employees' Social Security numbers. AŌer this conﬁrmaƟon, also on September 30, 2026, the County immediately removed the unredacted record from the requester's access and conﬁrmed that the requester had deleted the electronic copy and would not further review, copy, or",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43119.pdf": {
+  "excerpt": "On August 10, 2026, we completed our thorough review and determined that a limited amount of personal information may have been accessed by an unauthorized party in connection with this incident. What Information Was Involved? The types of information that may have been contained within the affected data includes your first and last name, in combination with: test data. What We Are Doing. Upon learning of this event, we immediately took steps to secure our email environment and investigate the event. We are also implementing additional technical safeguards to further enhance the security of in",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43131.pdf": {
+  "excerpt": "In March 2026, we learned that information of certain individuals was potentially acquired without authorization. With the assistance of cybersecurity specialists, we promptly took steps to obtain the data and conduct a comprehensive review to determine what information was acquired and to whom such information relates, as well to identify appropriate address information for those potentially impacted. We then worked diligently to identify and notify potentially affected individuals. This process was completed on September 4, 2026.",
+  "domain": ""
  }
 }
