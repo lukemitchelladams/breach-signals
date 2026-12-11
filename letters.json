@@ -1290,5 +1290,13 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43131.pdf": {
   "excerpt": "In March 2026, we learned that information of certain individuals was potentially acquired without authorization. With the assistance of cybersecurity specialists, we promptly took steps to obtain the data and conduct a comprehensive review to determine what information was acquired and to whom such information relates, as well to identify appropriate address information for those potentially impacted. We then worked diligently to identify and notify potentially affected individuals. This process was completed on September 4, 2026.",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Pyramid%20Proof%20-%20General.pdf": {
+  "excerpt": "On or about August 14, 2025, we became aware of suspicious activity on our network and promptly launched an investigation with the assistance of third-party forensic specialists. The initial review found no indication that data had been impacted. However, on September 30, 2025, we determined that data stored on our servers had been downloaded without authorization between August 13 and 14, 2025. We then conducted a comprehensive review, with the assistance of a third-party data review specialist, to identify the affected information and individuals. We recently completed this review.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Cleverbridge%20-%20Regulator%20Notice%20-%20CA_0.pdf": {
+  "excerpt": "On November 4, 2026, we detected unauthorized activity in part of our production environment. We acted immediately to cut off unauthorized access and temporarily took affected systems offline to address the issue, which meant our websites and checkout were temporarily unavailable. Our websites and checkout were brought back online the same day, and we continue to process orders. After discovering the incident, we promptly initiated our incident response protocols and engaged cybersecurity experts to assist in our investigation of the incident. The investigation determined that on November 4, 2",
+  "domain": ""
  }
 }
