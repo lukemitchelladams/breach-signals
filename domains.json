@@ -6994,5 +6994,113 @@
   "via": "clearbit",
   "org": "Nestlé",
   "ts": "2026-12-11"
+ },
+ "compunnel": {
+  "domain": "compunnel.com",
+  "via": "clearbit",
+  "org": "Compunnel, Inc.",
+  "ts": "2026-12-12"
+ },
+ "onbe": {
+  "domain": "onbe.com",
+  "via": "clearbit",
+  "org": "Onbe Inc.",
+  "ts": "2026-12-12"
+ },
+ "deloitte llp": {
+  "domain": "deloitte.com",
+  "via": "clearbit",
+  "org": "Deloitte LLP",
+  "ts": "2026-12-12"
+ },
+ "graphic packaging international": {
+  "domain": "graphicpkg.com",
+  "via": "clearbit",
+  "org": "Graphic Packaging International",
+  "ts": "2026-12-12"
+ },
+ "ncd agency": {
+  "domain": "",
+  "via": "not found",
+  "org": "NCD Agency LLC",
+  "ts": "2026-12-12"
+ },
+ "binti": {
+  "domain": "binti.com",
+  "via": "clearbit",
+  "org": "Binti, Inc.",
+  "ts": "2026-12-12"
+ },
+ "funraise": {
+  "domain": "funraise.org",
+  "via": "clearbit",
+  "org": "Funraise, Inc.",
+  "ts": "2026-12-12"
+ },
+ "flight centre travel group usa": {
+  "domain": "fctgcareers.com",
+  "via": "clearbit",
+  "org": "Flight Centre Travel Group (USA) Inc.",
+  "ts": "2026-12-12"
+ },
+ "tracerfy fastappend": {
+  "domain": "",
+  "via": "not found",
+  "org": "Tracerfy / FastAppend",
+  "ts": "2026-12-12"
+ },
+ "finishline": {
+  "domain": "",
+  "via": "not found",
+  "org": "finishline",
+  "ts": "2026-12-12"
+ },
+ "woodgrain": {
+  "domain": "",
+  "via": "not found",
+  "org": "woodgrain",
+  "ts": "2026-12-12"
+ },
+ "lcnb national bank": {
+  "domain": "lcnb.com",
+  "via": "clearbit",
+  "org": "LCNB National Bank",
+  "ts": "2026-12-12"
+ },
+ "ncd": {
+  "domain": "",
+  "via": "not found",
+  "org": "NCD",
+  "ts": "2026-12-12"
+ },
+ "cgi": {
+  "domain": "",
+  "via": "not found",
+  "org": "CGI",
+  "ts": "2026-12-12"
+ },
+ "first national bank of hartford": {
+  "domain": "",
+  "via": "not found",
+  "org": "First National Bank of Hartford",
+  "ts": "2026-12-12"
+ },
+ "convatec": {
+  "domain": "convatec.com",
+  "via": "clearbit",
+  "org": "Convatec",
+  "ts": "2026-12-12"
+ },
+ "katy internal medicine associates": {
+  "domain": "",
+  "via": "not found",
+  "org": "Katy Internal Medicine Associates",
+  "ts": "2026-12-12"
+ },
+ "radnet": {
+  "domain": "radnet.com",
+  "via": "clearbit",
+  "org": "RadNet",
+  "ts": "2026-12-12"
  }
 }

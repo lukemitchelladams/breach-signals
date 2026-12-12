@@ -1298,5 +1298,37 @@
  "https://oag.ca.gov/system/files/Cleverbridge%20-%20Regulator%20Notice%20-%20CA_0.pdf": {
   "excerpt": "On November 4, 2026, we detected unauthorized activity in part of our production environment. We acted immediately to cut off unauthorized access and temporarily took affected systems offline to address the issue, which meant our websites and checkout were temporarily unavailable. Our websites and checkout were brought back online the same day, and we continue to process orders. After discovering the incident, we promptly initiated our incident response protocols and engaged cybersecurity experts to assist in our investigation of the incident. The investigation determined that on November 4, 2",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Compunnel%20Mailing%20Proof_Redacted.pdf": {
+  "excerpt": "On August 25, 2026, we discovered unusual activity on our network. Upon discovery, we immediately engaged our cybersecurity team and third-party specialists to perform a thorough investigation into the nature and scope of the incident. Based on the investigation to date, it has been determined that certain information may have been subject to unauthorized access. As a result, together with third-party specialists, we began a comprehensive and time-consuming review of the potentially impacted data to determine the type of information contained therein and to whom that information related. While",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Onbe%20Individual%20Notice%2012-10.pdf": {
+  "excerpt": "On October 25, 2026, we became aware of potential unauthorized activity within one of Onbe's platforms. Upon discovery, we took the affected platform offline the same day, launched an investigation with the support of an independent incident response firm, and took steps to prevent further unauthorized activity. Through the investigation, Onbe determined on November 2, 2026 that the unauthorized party may have accessed your personal information. At this time, we are not aware of any actual or attempted misuse of your information as a result of this incident. What information may have been invo",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf": {
+  "excerpt": "On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records. Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts. Deloitte also notified law enforcement officials. Then, Deloitte undertook an extensive analysis of the affected files to determine whether individually identifying data may have been involved. As a result of our investigation, we determin",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/GPI%20Sample%20Notice.pdf": {
+  "excerpt": "On December 2, 2026, Rival HR informed Graphic Packaging International that on November 26, 2026, an unauthorized individual accessed a platform (formerly known as SilkRoad) operated by one of our third-party archiving service providers, Rival HR, using login credentials that had been compromised. The individual exploited a security vulnerability in the platform that allowed access to employee information beyond what the account was authorized to view. Upon discovering the incident, Rival HR took steps to prevent further unauthorized access, including restricting access to the affected functio",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/NCD%20Agency%20LLC%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On Monday, September 14, 2026, NCD Information Security was notified of unusual activity; NCD opened an investigation that included third-party counsel and a forensic cybersecurity firm. The investigation determined that an API log showed unauthorized database queries on July 15 and 16, 2026, that may have returned member records. NCD has not been able to determine whether the query results were downloaded or transferred out of NCD's environment. As of September 30, 2026, NCD confirmed that the query results could have contained personal information.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20Individual%20Notice%20%2812%2011%2026%29.pdf": {
+  "excerpt": "In October 2026, an unauthorized third party deceived Firm personnel by misrepresenting their identity and accessed some files on our network.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Exact%20Sciences%20-%20Template%20Notification%20Letter.pdf": {
+  "excerpt": "On July 8, 2026, Abbott's Cancer Diagnostics business (formerly known as Exact Sciences) discovered that an unauthorized third party gained access to certain of its systems beginning on or about June 19, 2026. Upon discovery, action was immediately taken to contain the impacted systems, an investigation was launched, and law enforcement was notified. Due to the complex nature of the impacted data, the investigation required detailed automated and manual reviews of the data to determine what and who may have been impacted. On November 23, 2026, this review was completed and we are reaching out ",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20of%20Notice_1.pdf": {
+  "excerpt": "Binti used a software tool called Metabase to produce reports. On August 13, 2026, Binti identified a security incident involving Metabase, which impacted many Metabase customers. We shut off access to Metabase within one hour. The incident was limited to Metabase and did not affect Binti's software product.",
+  "domain": ""
  }
 }
