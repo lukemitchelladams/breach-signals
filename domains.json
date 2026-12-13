@@ -4395,7 +4395,7 @@
   "domain": "",
   "via": "not found",
   "org": "PCH Digital, LLC",
-  "ts": "2026-11-12"
+  "ts": "2026-12-13"
  },
  "fat brands": {
   "domain": "fatbrands.com",
@@ -4413,13 +4413,13 @@
   "domain": "",
   "via": "not found",
   "org": "Schoharie County Office of Community Services",
-  "ts": "2026-11-12"
+  "ts": "2026-12-13"
  },
  "tastyfx": {
   "domain": "",
   "via": "not found",
   "org": "tastyfx",
-  "ts": "2026-11-12"
+  "ts": "2026-12-13"
  },
  "proliant": {
   "domain": "proliant.com",
@@ -7102,5 +7102,17 @@
   "via": "clearbit",
   "org": "RadNet",
   "ts": "2026-12-12"
+ },
+ "hunton andrews kurth": {
+  "domain": "huntonak.com",
+  "via": "clearbit",
+  "org": "Hunton Andrews Kurth",
+  "ts": "2026-12-13"
+ },
+ "fallon county federal credit union": {
+  "domain": "",
+  "via": "not found",
+  "org": "Fallon County Federal Credit Union",
+  "ts": "2026-12-13"
  }
 }
