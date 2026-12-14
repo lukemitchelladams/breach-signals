@@ -1330,5 +1330,17 @@
  "https://oag.ca.gov/system/files/Sample%20of%20Notice_1.pdf": {
   "excerpt": "Binti used a software tool called Metabase to produce reports. On August 13, 2026, Binti identified a security incident involving Metabase, which impacted many Metabase customers. We shut off access to Metabase within one hour. The incident was limited to Metabase and did not affect Binti's software product.",
   "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43155.pdf": {
+  "excerpt": "Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more about Telerik Document Processing Libraries licensing https://prgress.co/3PwQMut Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. ",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA42872.pdf": {
+  "excerpt": "Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more about Telerik Document Processing Libraries licensing https://prgress.co/3PwQMut Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. ",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43005.pdf": {
+  "excerpt": "On January 11, 2026, GTI became aware of suspicious activity in its network in which an unauthorized third party gained access to certain systems within its network. Upon becoming aware of this event, GTI promptly launched an investigation, with the assistance of third-party cybersecurity specialists, to determine the nature and scope of the event. GTI also took steps to secure its environment. Through the investigation, GTI learned that an unauthorized third party copied certain files from the computer network on January 11, 2026. After identifying the files involved, GTI began conducting a t",
+  "domain": ""
  }
 }

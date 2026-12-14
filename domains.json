@@ -7114,5 +7114,29 @@
   "via": "not found",
   "org": "Fallon County Federal Credit Union",
   "ts": "2026-12-13"
+ },
+ "meca therapies": {
+  "domain": "",
+  "via": "not found",
+  "org": "MECA Therapies",
+  "ts": "2026-12-14"
+ },
+ "better properties eastside": {
+  "domain": "betterpropertieseastside.com",
+  "via": "clearbit",
+  "org": "Better Properties Eastside",
+  "ts": "2026-12-14"
+ },
+ "advisors trust planning": {
+  "domain": "",
+  "via": "not found",
+  "org": "Advisors Trust Planning",
+  "ts": "2026-12-14"
+ },
+ "evergen": {
+  "domain": "evergengroup.com",
+  "via": "clearbit",
+  "org": "Evergen",
+  "ts": "2026-12-14"
  }
 }
