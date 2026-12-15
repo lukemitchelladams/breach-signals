@@ -1342,5 +1342,21 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43005.pdf": {
   "excerpt": "On January 11, 2026, GTI became aware of suspicious activity in its network in which an unauthorized third party gained access to certain systems within its network. Upon becoming aware of this event, GTI promptly launched an investigation, with the assistance of third-party cybersecurity specialists, to determine the nature and scope of the event. GTI also took steps to secure its environment. Through the investigation, GTI learned that an unauthorized third party copied certain files from the computer network on January 11, 2026. After identifying the files involved, GTI began conducting a t",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/L01_Source_R1.pdf": {
+  "excerpt": "Mercadien detected the data security incident on November 7, 2025. Mercadien informed us that it completed a third-party investigation to confirm the extent of the compromise and then completed a comprehensive data analysis to identify impacted individuals. Mercadien advised that the investigation determined that between September 17, 2025, and October 9, 2025, an unauthorized actor accessed and acquired certain files. Mercadien recently provided MCB with the resulting list of potentially impacted individuals. Thereafter, MCB worked to gather address information so that notice could be provide",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Redacted%20-%20FYE%20-%20Adult%20-%20Redacted_Redacted.pdf": {
+  "excerpt": " ",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/ELN-29028%20OPN%20Healthcare_0.pdf": {
+  "excerpt": "On or about June 3, 2026, OPN discovered unauthorized access to one (1) of our business email user accounts.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Jiva%20Health_Sample%20notice.pdf": {
+  "excerpt": "On or around July 24, 2026, we identified a potential network intrusion that affected a limited number of our environment. Upon discovery, we immediately took steps to further secure our network and engaged a third-party forensic firm to investigate the incident. On November 12, 2026, following a full and thorough investigation, we determined that a limited amount of PHI kept in the normal course of business may have been accessed by an unauthorized third party in connection with this incident. ​",
+  "domain": ""
  }
 }
