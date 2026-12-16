@@ -1378,5 +1378,9 @@
  "https://oag.ca.gov/system/files/CA-AG-sample-notice-2026-12-04.pdf": {
   "excerpt": "We are writing to tell you that an attacker accessed Lindy records containing information associated with this email address. On November 7, 2026, the attacker gained unauthorized access to Lindy systems and used Lindy-owned accounts to access external AI services. During our subsequent investigation and follow-up work, we found that the attacker accessed records containing customer information.",
   "domain": "lindy.ai"
+ },
+ "https://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf": {
+  "excerpt": "On November 30, 2026, we discovered unauthorized access to our systems. Our investigation found that the unauthorized access took place between November 1 and November 30, 2026. We immediately took our services offline, secured our systems and started an investigation. Our services, including designmodo.com and Postcards, are temporarily unavailable while we restore them safely. We will email you again as soon as they are back online.",
+  "domain": "designmodo.com"
  }
 }

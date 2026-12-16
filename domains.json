@@ -7366,5 +7366,53 @@
   "via": "clearbit",
   "org": "Wild Health",
   "ts": "2026-12-16"
+ },
+ "guitar center": {
+  "domain": "guitarcenter.com",
+  "via": "clearbit",
+  "org": "Guitar Center, Inc.",
+  "ts": "2026-12-16"
+ },
+ "party rental": {
+  "domain": "partyrentalltd.com",
+  "via": "clearbit",
+  "org": "Party Rental Ltd.",
+  "ts": "2026-12-16"
+ },
+ "waverly health center": {
+  "domain": "waverlyhealthcenter.org",
+  "via": "clearbit",
+  "org": "Waverly Health Center",
+  "ts": "2026-12-16"
+ },
+ "c r laurence": {
+  "domain": "crlaurence.com",
+  "via": "clearbit",
+  "org": "C.R. Laurence Co., Inc.",
+  "ts": "2026-12-16"
+ },
+ "clinchoice": {
+  "domain": "clinchoice.com",
+  "via": "clearbit",
+  "org": "ClinChoice Inc",
+  "ts": "2026-12-16"
+ },
+ "veracyte": {
+  "domain": "veracyte.com",
+  "via": "clearbit",
+  "org": "Veracyte, Inc.",
+  "ts": "2026-12-16"
+ },
+ "biomarin": {
+  "domain": "",
+  "via": "not found",
+  "org": "BioMarin",
+  "ts": "2026-12-16"
+ },
+ "hoglund mrozik p l l c": {
+  "domain": "hoglundlaw.com",
+  "via": "clearbit",
+  "org": "Hoglund & Mrozik, P.L.L.C.",
+  "ts": "2026-12-16"
  }
 }
