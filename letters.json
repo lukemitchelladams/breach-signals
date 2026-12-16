@@ -1358,5 +1358,25 @@
  "https://oag.ca.gov/system/files/Jiva%20Health_Sample%20notice.pdf": {
   "excerpt": "On or around July 24, 2026, we identified a potential network intrusion that affected a limited number of our environment. Upon discovery, we immediately took steps to further secure our network and engaged a third-party forensic firm to investigate the incident. On November 12, 2026, following a full and thorough investigation, we determined that a limited amount of PHI kept in the normal course of business may have been accessed by an unauthorized third party in connection with this incident. ​",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/FINAL%20Experian%20Letter-DBM-6304_MOO_SAS_L01_V2%285025121.1%29.pdf": {
+  "excerpt": "On October 30, 2026, Mutual detected unusual activity on an internal server and quickly determined the server had been accessed by an unauthorized third party. Mutual immediately contained the activity, including removing the unauthorized third party from our systems and blocking further access. We also engaged an independent and industry-leading cybersecurity and digital forensics firm to conduct an investigation and determine the size and scope of the incident. The attack did not disrupt Mutual's business operations.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sound%20-%20California%20Notification.pdf": {
+  "excerpt": "We recently completed an investigation related to an email access incident. Upon learning of the incident, Sound Physicians' security team promptly took steps to secure the account and third-party experts were engaged to investigate. The investigation determined that the unauthorized party accessed emails and files accessible through the account. The unauthorized individual had access to a single employee email account for less than four hours on June 15, 2026.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_8.pdf": {
+  "excerpt": "On October 10, 2026, we discovered that one of our attorneys had been misled into sharing certain documents with an unauthorized third party on October 9, 2026. This event occurred on a single day, and we immediately began an investigation with the support of external experts. We also notified law enforcement. The issue was limited to the specific files shared with the third party; Morrison Foerster systems were not compromised. We conducted a thorough review of the documents involved and, on or around November 11, 2026, we determined that one or more of the documents contained information abo",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/2026.12.14%20SGUS%20OMEGA%20Customer%20Notice%20Letter%20Data%20Breach.pdf": {
+  "excerpt": "During these dates, unauthorized third parties exploited a vulnerability in a module connecting the store to payment providers and gained access to certain customer data.",
+  "domain": "swatchgroup.com"
+ },
+ "https://oag.ca.gov/system/files/CA-AG-sample-notice-2026-12-04.pdf": {
+  "excerpt": "We are writing to tell you that an attacker accessed Lindy records containing information associated with this email address. On November 7, 2026, the attacker gained unauthorized access to Lindy systems and used Lindy-owned accounts to access external AI services. During our subsequent investigation and follow-up work, we found that the attacker accessed records containing customer information.",
+  "domain": "lindy.ai"
  }
 }
