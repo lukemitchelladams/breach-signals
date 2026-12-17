@@ -1382,5 +1382,9 @@
  "https://oag.ca.gov/system/files/Designmodo_Notice_of_Data_Breach_sample.pdf": {
   "excerpt": "On November 30, 2026, we discovered unauthorized access to our systems. Our investigation found that the unauthorized access took place between November 1 and November 30, 2026. We immediately took our services offline, secured our systems and started an investigation. Our services, including designmodo.com and Postcards, are temporarily unavailable while we restore them safely. We will email you again as soon as they are back online.",
   "domain": "designmodo.com"
+ },
+ "https://oag.ca.gov/system/files/Enara%20Notification%20Letter%20SAMPLE.pdf": {
+  "excerpt": "On September 10, 2026, Enara detected suspicious activity associated with our provider application. We immediately began an investigation and took steps to contain and remediate the situation including changing passwords, disabling impacted accounts, notifying federal law enforcement, and engaging data security and privacy professionals to assist in our investigation and response. The investigation determined that there was unauthorized access to this platform for only a limited time on September 10, 2026. There was no unauthorized activity within our network or other systems. Through our inve",
+  "domain": ""
  }
 }

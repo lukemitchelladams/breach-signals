@@ -2145,19 +2145,19 @@
   "domain": "",
   "via": "not found",
   "org": "MLD Mortgage Inc. dba The Money Store",
-  "ts": "2026-11-16"
+  "ts": "2026-12-17"
  },
  "city of foster city": {
   "domain": "",
   "via": "not found",
   "org": "City of Foster City",
-  "ts": "2026-11-16"
+  "ts": "2026-12-17"
  },
  "bdg law group": {
   "domain": "",
   "via": "not found",
   "org": "BDG Law Group",
-  "ts": "2026-11-16"
+  "ts": "2026-12-17"
  },
  "allcare health": {
   "domain": "allcarehealth.com",
@@ -7414,5 +7414,65 @@
   "via": "clearbit",
   "org": "Hoglund & Mrozik, P.L.L.C.",
   "ts": "2026-12-16"
+ },
+ "scharf pera": {
+  "domain": "scharfpera.com",
+  "via": "clearbit",
+  "org": "Scharf Pera & Co PLLC",
+  "ts": "2026-12-17"
+ },
+ "epson america": {
+  "domain": "",
+  "via": "not found",
+  "org": "Epson America Inc.",
+  "ts": "2026-12-17"
+ },
+ "community counseling services": {
+  "domain": "ccs-sd.org",
+  "via": "clearbit",
+  "org": "Community Counseling Services",
+  "ts": "2026-12-17"
+ },
+ "neshoba valley regional dispatch district": {
+  "domain": "neshobacounty.net",
+  "via": "clearbit",
+  "org": "Neshoba Valley Regional Dispatch District",
+  "ts": "2026-12-17"
+ },
+ "ymca of western north carolina": {
+  "domain": "ymcawnc.org",
+  "via": "clearbit",
+  "org": "YMCA of Western North Carolina",
+  "ts": "2026-12-17"
+ },
+ "international paper": {
+  "domain": "",
+  "via": "not found",
+  "org": "International Paper Company",
+  "ts": "2026-12-17"
+ },
+ "weinberg wheeler hudgins gunn dial": {
+  "domain": "wwhgd.com",
+  "via": "clearbit",
+  "org": "Weinberg Wheeler Hudgins Gunn & Dial",
+  "ts": "2026-12-17"
+ },
+ "eisneramper": {
+  "domain": "eisneramper.com",
+  "via": "clearbit",
+  "org": "EisnerAmper",
+  "ts": "2026-12-17"
+ },
+ "sound physicians": {
+  "domain": "soundphysicians.com",
+  "via": "clearbit",
+  "org": "Sound Physicians",
+  "ts": "2026-12-17"
+ },
+ "empower": {
+  "domain": "empower.com",
+  "via": "clearbit",
+  "org": "Empower",
+  "ts": "2026-12-17"
  }
 }
