@@ -2235,19 +2235,19 @@
   "domain": "",
   "via": "not found",
   "org": "Inner City Education Foundation",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "cde": {
   "domain": "",
   "via": "not found",
   "org": "CDE",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "john g yphantides a professional law": {
   "domain": "",
   "via": "not found",
   "org": "John G. Yphantides, a Professional Law Corporation",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "neuro wellness spa": {
   "domain": "neuro-wellness.org",
@@ -4743,7 +4743,7 @@
   "domain": "",
   "via": "not found",
   "org": "Colla Health, Inc.",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "uchealth and affiliated healthcare facilities": {
   "domain": "uchealth.org",
@@ -4761,7 +4761,7 @@
   "domain": "",
   "via": "not found",
   "org": "Apartment Income REIT LLC",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "battelle memorial institute": {
   "domain": "battelle.org",
@@ -4773,7 +4773,7 @@
   "domain": "",
   "via": "not found",
   "org": "Kern County Hospital Authority",
-  "ts": "2026-11-17"
+  "ts": "2026-12-18"
  },
  "altamed health services": {
   "domain": "altamed.org",
@@ -7474,5 +7474,101 @@
   "via": "clearbit",
   "org": "Empower",
   "ts": "2026-12-17"
+ },
+ "iso claims services": {
+  "domain": "",
+  "via": "not found",
+  "org": "ISO Claims Services, Inc.",
+  "ts": "2026-12-18"
+ },
+ "logan university": {
+  "domain": "logan.edu",
+  "via": "clearbit",
+  "org": "Logan University",
+  "ts": "2026-12-18"
+ },
+ "melaleuca": {
+  "domain": "melaleuca.com",
+  "via": "clearbit",
+  "org": "Melaleuca, Inc.",
+  "ts": "2026-12-18"
+ },
+ "vorando realty trust": {
+  "domain": "",
+  "via": "not found",
+  "org": "Vorando Realty Trust",
+  "ts": "2026-12-18"
+ },
+ "scripps health": {
+  "domain": "scripps.org",
+  "via": "clearbit",
+  "org": "Scripps Health",
+  "ts": "2026-12-18"
+ },
+ "yazio gmbh": {
+  "domain": "",
+  "via": "not found",
+  "org": "YAZIO GmbH",
+  "ts": "2026-12-18"
+ },
+ "managed care and senior care options": {
+  "domain": "managedcarepartners.net",
+  "via": "clearbit",
+  "org": "Managed Care Inc. and Senior Care Options Inc.",
+  "ts": "2026-12-18"
+ },
+ "softerware": {
+  "domain": "softerware.com",
+  "via": "clearbit",
+  "org": "SofterWare, Inc.",
+  "ts": "2026-12-18"
+ },
+ "shelby county indiana": {
+  "domain": "",
+  "via": "not found",
+  "org": "Shelby County, Indiana",
+  "ts": "2026-12-18"
+ },
+ "hawaii real estate loan document archive": {
+  "domain": "hawaiirealestatesearch.com",
+  "via": "clearbit",
+  "org": "Hawaii Real Estate Loan Document Archive",
+  "ts": "2026-12-18"
+ },
+ "bain capital": {
+  "domain": "baincapital.com",
+  "via": "clearbit",
+  "org": "Bain Capital",
+  "ts": "2026-12-18"
+ },
+ "blackstone": {
+  "domain": "blackstone.com",
+  "via": "clearbit",
+  "org": "Blackstone",
+  "ts": "2026-12-18"
+ },
+ "union gap school district": {
+  "domain": "",
+  "via": "not found",
+  "org": "Union Gap School District",
+  "ts": "2026-12-18"
+ },
+ "r s associates cpa psc": {
+  "domain": "",
+  "via": "not found",
+  "org": "R. S. & Associates, CPA-PSC",
+  "ts": "2026-12-18"
+ },
+ "advancedmd": {
+  "domain": "advancedmd.com",
+  "via": "clearbit",
+  "org": "AdvancedMD",
+  "ts": "2026-12-18"
+ },
+ "cny fertility": {
+  "domain": "cnyfertility.com",
+  "via": "clearbit",
+  "org": "CNY Fertility",
+  "ts": "2026-12-18"
  }
 }

@@ -1386,5 +1386,25 @@
  "https://oag.ca.gov/system/files/Enara%20Notification%20Letter%20SAMPLE.pdf": {
   "excerpt": "On September 10, 2026, Enara detected suspicious activity associated with our provider application. We immediately began an investigation and took steps to contain and remediate the situation including changing passwords, disabling impacted accounts, notifying federal law enforcement, and engaging data security and privacy professionals to assist in our investigation and response. The investigation determined that there was unauthorized access to this platform for only a limited time on September 10, 2026. There was no unauthorized activity within our network or other systems. Through our inve",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/SAMPLE%20CONSUMER%20NOTIFICATION%20-%20GENERAL.pdf": {
+  "excerpt": "On October 30, 2026, the Company identified suspicious activity originating from the Agency's environment. After becoming aware of the suspicious activity, the Agency initiated an investigation to determine the circumstances surrounding the incident. This investigation is ongoing. Please know, the incident was limited to the Agency's environment and did not involve a compromise of iiX or other Verisk systems or databases. On November 17, 2026, based on information available to date, the Company determined that certain personal information may have been subject to unauthorized access and/or acq",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Logan%20University%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On or about May 16, 2025, Logan became aware of suspicious activity within our computer network. Upon discovery, we immediately took steps to secure our network and began working with third-party specialists to determine the full nature and scope of the activity. The investigation determined that there was unauthorized access to certain systems within the Logan environment on May 16, 2025, and that certain files were accessed and/or acquired by an unauthorized actor during that time. Upon completion of the investigation, we undertook a thorough and time-intensive review of the files impacted t",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Melaleuca_Customer_Notification_CA_12_17_2026.pdf": {
+  "excerpt": "In late November, our Cybersecurity Team detected suspicious activity involving some of our customer accounts. Our investigation determined that an unauthorized third party had successfully gained limited access to certain customer accounts. They used that limited access to change the passwords for those accounts. They then used replacement passwords to access additional information from those accounts. Our investigation determined that your Melaleuca account was among the accounts accessed without authorization.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/YAZIO_English_Notice_Sample.pdf": {
+  "excerpt": " ",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Managed%20Care%20and%20Senior%20Care%20Options%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "                               ",
+  "domain": ""
  }
 }
