@@ -4797,7 +4797,7 @@
   "domain": "",
   "via": "not found",
   "org": "Photoworks Inc.",
-  "ts": "2026-11-18"
+  "ts": "2026-12-19"
  },
  "velocity outdoor": {
   "domain": "velocity-outdoor.com",
@@ -4827,13 +4827,13 @@
   "domain": "",
   "via": "not found",
   "org": "Kern Medical, owned and operated by Kern County Hospital Authority",
-  "ts": "2026-11-18"
+  "ts": "2026-12-19"
  },
  "department of health care access and information": {
   "domain": "",
   "via": "not found",
   "org": "Department of Health Care Access and Information",
-  "ts": "2026-11-18"
+  "ts": "2026-12-19"
  },
  "wellcare of washington": {
   "domain": "wellcareonline.com",
@@ -7570,5 +7570,125 @@
   "via": "clearbit",
   "org": "CNY Fertility",
   "ts": "2026-12-18"
+ },
+ "papa": {
+  "domain": "",
+  "via": "not found",
+  "org": "Papa, Inc.",
+  "ts": "2026-12-19"
+ },
+ "leafwell": {
+  "domain": "leafwell.com",
+  "via": "clearbit",
+  "org": "Leafwell, Inc.",
+  "ts": "2026-12-19"
+ },
+ "voya financial advisors": {
+  "domain": "",
+  "via": "not found",
+  "org": "Voya Financial Advisors, Inc.",
+  "ts": "2026-12-19"
+ },
+ "star and crescent boat": {
+  "domain": "",
+  "via": "not found",
+  "org": "Star and Crescent Boat Company",
+  "ts": "2026-12-19"
+ },
+ "too lost": {
+  "domain": "toolost.com",
+  "via": "clearbit",
+  "org": "Too Lost LLC",
+  "ts": "2026-12-19"
+ },
+ "orange county head start": {
+  "domain": "",
+  "via": "not found",
+  "org": "Orange County Head Start, Inc.",
+  "ts": "2026-12-19"
+ },
+ "whiting turner contracting": {
+  "domain": "whiting-turner.com",
+  "via": "clearbit",
+  "org": "The Whiting-Turner Contracting Company",
+  "ts": "2026-12-19"
+ },
+ "quest diagnostics incorporated": {
+  "domain": "questdiagnostics.com",
+  "via": "clearbit",
+  "org": "Quest Diagnostics Incorporated",
+  "ts": "2026-12-19"
+ },
+ "paradigm press": {
+  "domain": "paradigmpressgroup.com",
+  "via": "clearbit",
+  "org": "Paradigm Press, LLC",
+  "ts": "2026-12-19"
+ },
+ "rush enterprises": {
+  "domain": "rushenterprises.com",
+  "via": "clearbit",
+  "org": "Rush Enterprises, Inc.",
+  "ts": "2026-12-19"
+ },
+ "computer systems integrated": {
+  "domain": "",
+  "via": "not found",
+  "org": "Computer Systems Integrated",
+  "ts": "2026-12-19"
+ },
+ "pyramid advisors limited partnership": {
+  "domain": "pyramideservices.com",
+  "via": "clearbit",
+  "org": "Pyramid Advisors Limited Partnership",
+  "ts": "2026-12-19"
+ },
+ "au10tix": {
+  "domain": "",
+  "via": "not found",
+  "org": "Au10tix",
+  "ts": "2026-12-19"
+ },
+ "aall insurance group southwest": {
+  "domain": "aall.net",
+  "via": "clearbit",
+  "org": "AALL Insurance Group Southwest, LLC",
+  "ts": "2026-12-19"
+ },
+ "jeffery o briggs cfp": {
+  "domain": "tryjeffery.com",
+  "via": "clearbit",
+  "org": "Jeffery O. Briggs, CFP®",
+  "ts": "2026-12-19"
+ },
+ "hilcorp energy": {
+  "domain": "",
+  "via": "not found",
+  "org": "Hilcorp Energy Company",
+  "ts": "2026-12-19"
+ },
+ "usps sample pack": {
+  "domain": "",
+  "via": "not found",
+  "org": "USPS — Sample Pack",
+  "ts": "2026-12-19"
+ },
+ "levitt safety": {
+  "domain": "levitt-safety.com",
+  "via": "clearbit",
+  "org": "Levitt-Safety",
+  "ts": "2026-12-19"
+ },
+ "ohiohealth": {
+  "domain": "ohiohealth.com",
+  "via": "clearbit",
+  "org": "OhioHealth",
+  "ts": "2026-12-19"
+ },
+ "abrigo": {
+  "domain": "abrigo.com",
+  "via": "clearbit",
+  "org": "Abrigo",
+  "ts": "2026-12-19"
  }
 }

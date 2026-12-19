@@ -1406,5 +1406,53 @@
  "https://oag.ca.gov/system/files/Managed%20Care%20and%20Senior%20Care%20Options%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
   "excerpt": "                               ",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Papa%2C%20Inc%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On October 2, 2026, Papa detected suspicious activity related to our network and began an investigation into the nature and scope of the activity. Our investigation determined that an unauthorized actor gained access to our network between October 2, 2026 and October 3, 2026 and may have viewed certain information while within the network. We conducted a detailed review of the potentially impacted data to determine what information it may contain and to whom it belongs. We completed this review on November 16, 2026, and are notifying potentially impacted individuals on behalf of certain Papa p",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Leafwell%20CA%20Regulatory%20Notice%20Letter_0.pdf": {
+  "excerpt": "On September 10, 2026, we became aware of a security vulnerability affecting the Metabase intelligence software that we use to support our business logistics operations. In response, we began an investigation with the assistance of cybersecurity experts. Our investigation determined that an unauthorized actor exploited the vulnerability in Metabase's software and, on August 10, 2026, acquired data related to Leafwell's account. We then undertook a comprehensive review of this data and, on or about October 19, 2026, learned that some of your personal information was contained within the potenti",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Scripps%20-%20FINAL%20Adult%20No%20CM_.pdf": {
+  "excerpt": "On August 14, 2026, we learned that an unauthorized third party gained access to a Scripps employee email account. Upon discovering the incident, we promptly secured the email account and began an internal investigation. We also engaged a forensic security firm to assist with our investigation and to confirm the security of our email system. The investigation determined that an unauthorized third party accessed the account from August 13, 2026 to August 14, 2026, and that certain emails and files were accessed by the unauthorized party. The access was limited to one email account and that user",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20Notice%20Letter_9.pdf": {
+  "excerpt": "On October 29, 2026, we discovered that an unauthorized third party accessed the Voya for Professionals online portal (VPro). We concluded an unauthorized third party accessed and obtained data from the VPro between October 26, 2026 and October 27, 2026.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Star%20and%20Crescent%20Boat%20Company%20-%20dba%20Flagship%20Cruises%20%26%20Events%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On October 27, 2026, we became aware of suspicious activity affecting our systems. We initiated an investigation with the assistance of outside professionals and contained our network. The investigation determined that an unauthorized third party accessed certain Flagship Cruises & Events systems on October 27, 2026, and accessed or acquired certain files. A diligent review of files involved was conducted to identify whether they contained personal information, and if so, what personal information they contained and to whom that information relates. On November 19, 2026, our review identified ",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/CA%20Notification%20of%20Data%20Breach.pdf": {
+  "excerpt": "On October 5, 2026, Wild Health received a report of a data breach involving an electronic medical records platform it previously used. Wild Health investigated the report and, on or about November 3, 2026, confirmed the breach and determined that an unauthorized party may have obtained some of the information stored on the platform. Wild Health believes the incident began as early as October 3, 2026. This notice was not delayed as a result of a law enforcement investigation.",
+  "domain": "wildhealth.com"
+ },
+ "https://oag.ca.gov/system/files/USBFS6040_Too%20Lost%2C%20LLC%20-%20Sample_Redacted.pdf": {
+  "excerpt": "\"#$%& 2 & & &&&&& 3((& /()4& //5& 673((& /()478& 9)& $.& 9.:#;#.:#.4& <+)91& $.:& 4#1*.(-(=>& 1(<;$.>& (??#%9.=& $& 1(<;%#*#.)9@#& :9=94$-& )+94#& (? )#%@91#)&$.:&)(-+49(.)&?(%&9.:#;#.:#.4&<+)91&%9=*4)&*(-:#%)A&B#&*#-;&<+)91$-&$%49)4)&$.:&%#1(%:&-$0#-)&%#-#$)#C&<$.$=#C&$.: <(.#49D#&4*#9%&<+)91&=-(0$-->A & B#& $%#& E%949.=& 4(& -#4& >(+& F.(E& $0(+4& $& %#1#.4& :$4$& )#1+%94>& 9.19:#.4& 4*$4& <$>& *$@#& 9.@(-@#:& )(<#& (?& >(+%& ;#%)(.$- 9.?(%<$49(.A&B#&4$F#&4*#&;",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/OCHS%20-%20Regulatory%20Notification%20Letter%20-%20CA_0.pdf": {
+  "excerpt": "OCHS became aware of unusual activity within its computer network and immediately initiated an investigation into the matter, enlisting external cybersecurity experts to assist with the process. According to the investigation, an unknown actor gained unauthorized access to our network environment and may have accessed and / or downloaded certain files. On September 15, 2026, following a comprehensive review of those files, we learned that some of your personal information was contained within the potentially affected data which is the reason for this notification.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/The%20Whiting-Turner%20Contracting%20Company%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On November 20, 2026, Rival alerted WTCC that it became aware of suspicious activity involving WTCC's information. Upon learning of this, Rival and WTCC initiated investigations into the nature and scope of Rival's event. Rival's investigation subsequently confirmed that certain information within its software may have been viewed or taken without authorization. As part of these investigations and based upon information received from Rival, on December 4, 2026, we determined the data contained personal information and to whom the information related.",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20%28combined%29_0.pdf": {
+  "excerpt": "On November 25, 2026, Au10tix discovered that an unauthorized party exploited a vulnerability in one of Au10tix's systems and used it to access certain identity verification records associated with several of Au10tix's customers, including records for Coinbase customers. After identifying this incident, Au10tix evaluated its impact, later notifying Coinbase that its customers' data was involved. The unauthorized access happened entirely on systems that Au10tix owns and runs, and this incident was not on or related to any Coinbase system.",
+  "domain": "coinbase.com"
+ },
+ "https://oag.ca.gov/system/files/ELN-29260%20Quest%203%20Ad%20CM%20General%20r2prf.pdf": {
+  "excerpt": "On October 21, 2026, Quest Diagnostics identified unauthorized access to its Quanum Lab Services Manager (LSM) system, including patient information, which began on October 12, 2026. LSM is a system that certain clients use to place test orders and receive and look up results. Upon detecting this unauthorized activity, we launched our incident response protocols to contain the threat and safeguard our infrastructure and data, terminated the unauthorized access, and remediated and restored the system by October 23, 2026. We also engaged a third-party forensics firm to investigate the incident a",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Paradigm%20Press%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
+  "excerpt": "On or around August 17, 2026, Paradigm Press became aware of anomalous website activity. Paradigm Press immediately launched an investigation to confirm the full nature and scope of the activity. The investigation determined there was suspicious activity in the environment on August 15, 2026, and that certain files within the environment may have been accessed or downloaded without authorization during that time.",
+  "domain": ""
  }
 }
