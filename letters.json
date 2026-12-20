@@ -1454,5 +1454,17 @@
  "https://oag.ca.gov/system/files/Paradigm%20Press%20-%20Notice%20of%20Data%20Event%20-%20CA_0.pdf": {
   "excerpt": "On or around August 17, 2026, Paradigm Press became aware of anomalous website activity. Paradigm Press immediately launched an investigation to confirm the full nature and scope of the activity. The investigation determined there was suspicious activity in the environment on August 15, 2026, and that certain files within the environment may have been accessed or downloaded without authorization during that time.",
   "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43860.pdf": {
+  "excerpt": "On October 19, 2026, Prism personnel identified suspicious activity within portions of its environment. In response, Prism immediately engaged third-party cybersecurity specialists to help determine the nature and scope of the incident. The investigation revealed that an unauthorized third party gained access to portions of Prism's environment and appears to have accessed and obtained certain files belonging to Prism.",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43845.pdf": {
+  "excerpt": "Between March 21, 2026 and March 25, 2026 and on July 13, 2026, the unauthorized party accessed and acquired certain emails and SharePoint files. The investigation confirmed that this incident was limited to the one email account and associated SharePoint account and did not involve Acadia's electronic health record systems. Importantly, this incident did not disrupt Acadia's operations or its ability to care for patients. A review was initiated to determine the contents of those emails and files involved in the incident. Through this review, on August 21, 2026, Acadia identified files contain",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43841.pdf": {
+  "excerpt": "On November 2, 2026, we determined that some of your information may have been involved in an incident involving unauthorized access to certain employee accounts. We immediately engaged outside counsel and a leading cybersecurity ¿UP\u0003WR\u0003LQYHVWLJDWH\u0011\u00037KH\u0003LQYHVWLJDWLRQ\u0003GHWHUPLQHG\u0003WKDW\u0003DQ\u0003XQDXWKRUL]HG\u0003WKLUG\u0003SDUW\\\u0003JDLQHG\u0003DFFHVV\u0003WKURXJK\u0003VRFLDO\u0003HQJLQHHULQJ\u0011\u0003 :LWK\u0003WKDW\u0003DFFHVV\u000f\u0003WKH\u0003XQDXWKRUL]HG\u0003WKLUG\u0003SDUW\\\u0003ZDV\u0003DEOH\u0003WR\u0003GRZQORDG\u0003FHUWDLQ\u0003¿OHV\u0011\u0003:H\u0003WRRN\u0003VWHSV\u0003WR\u0003FRQWDLQ\u0003WKH\u0003LQFLGHQW\u000f\u0003 LQFOXGLQJ\u0003UHYRNLQJ\u0003WKH\u0003FRPSURPLVHG\u0003DFFRXQWV¶\u0003DFFHVV\u0011\u00037KH\u0003LQYHVWLJDWLRQ\u0003IRXQG\u0003QR\u0003RQJRLQJ\u0003HYLGHQFH\u0003RI\u0003DQ\\\u0003XQDXWKRUL]HG\u0003 DFWLY",
+  "domain": ""
  }
 }

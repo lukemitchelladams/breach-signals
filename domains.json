@@ -2427,25 +2427,25 @@
   "domain": "",
   "via": "not found",
   "org": "Computer Task Group, Incorporated",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "way to my heart": {
   "domain": "",
   "via": "not found",
   "org": "The Way to My Heart Inc.",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "catawba county": {
   "domain": "",
   "via": "not found",
   "org": "Catawba County",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "kymberlie mcnicholas": {
   "domain": "",
   "via": "not found",
   "org": "Kymberlie McNicholas",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "ganxxet": {
   "domain": "ganxxet.com",
@@ -2457,7 +2457,7 @@
   "domain": "",
   "via": "not found",
   "org": "BBC International LLC",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "fairlife": {
   "domain": "fairlife.com",
@@ -2469,13 +2469,13 @@
   "domain": "",
   "via": "not found",
   "org": "American Board of Preventative Medicine",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "rossby financial d b a toler financial group": {
   "domain": "",
   "via": "not found",
   "org": "Rossby Financial LLC d/b/a Toler Financial group",
-  "ts": "2026-11-19"
+  "ts": "2026-12-20"
  },
  "akeeli group": {
   "domain": "akeeli.com",
@@ -7690,5 +7690,17 @@
   "via": "clearbit",
   "org": "Abrigo",
   "ts": "2026-12-19"
+ },
+ "industrial louvers": {
+  "domain": "industriallouvers.com",
+  "via": "clearbit",
+  "org": "Industrial Louvers, Inc.",
+  "ts": "2026-12-20"
+ },
+ "msu billings foundation": {
+  "domain": "",
+  "via": "not found",
+  "org": "MSU Billings Foundation",
+  "ts": "2026-12-20"
  }
 }
