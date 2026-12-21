@@ -2073,7 +2073,7 @@
   "domain": "",
   "via": "not found",
   "org": "Ernst & Young LLP",
-  "ts": "2026-10-14"
+  "ts": "2026-12-21"
  },
  "lifespan physicians group of massachusetts d b a brown health medical group ma": {
   "domain": "lifespan.org",
@@ -5121,7 +5121,7 @@
   "domain": "",
   "via": "not found",
   "org": "Mixlab, Inc.",
-  "ts": "2026-11-20"
+  "ts": "2026-12-21"
  },
  "k l gates llp": {
   "domain": "klgates.com",
@@ -7702,5 +7702,161 @@
   "via": "not found",
   "org": "MSU Billings Foundation",
   "ts": "2026-12-20"
+ },
+ "greensea systems d b a green iq": {
+  "domain": "",
+  "via": "not found",
+  "org": "Greensea Systems, Inc., d/b/a Green IQ",
+  "ts": "2026-12-21"
+ },
+ "benefitfocus": {
+  "domain": "benefitfocus.com",
+  "via": "clearbit",
+  "org": "Benefitfocus, Inc",
+  "ts": "2026-12-21"
+ },
+ "seminole county florida clerk of circuit court and comptroller": {
+  "domain": "",
+  "via": "not found",
+  "org": "Seminole County, Florida Clerk of the Circuit Court and Comptroller",
+  "ts": "2026-12-21"
+ },
+ "oncehub": {
+  "domain": "oncehub.com",
+  "via": "clearbit",
+  "org": "OnceHub Inc.",
+  "ts": "2026-12-21"
+ },
+ "r m international": {
+  "domain": "",
+  "via": "not found",
+  "org": "R&M International LLC",
+  "ts": "2026-12-21"
+ },
+ "wikoff color": {
+  "domain": "wikoff.com",
+  "via": "clearbit",
+  "org": "Wikoff Color Corporation",
+  "ts": "2026-12-21"
+ },
+ "rexell usa": {
+  "domain": "",
+  "via": "not found",
+  "org": "Rexell USA, Inc.",
+  "ts": "2026-12-21"
+ },
+ "legacy productions d b a easy song": {
+  "domain": "legacyproductions.org",
+  "via": "clearbit",
+  "org": "Legacy Productions, Inc,. d/b/a Easy Song",
+  "ts": "2026-12-21"
+ },
+ "agents only technologies": {
+  "domain": "agentsonly.com",
+  "via": "clearbit",
+  "org": "Agents Only Technologies, Inc.",
+  "ts": "2026-12-21"
+ },
+ "bankers toolbox d b a abrigo": {
+  "domain": "bankersinsurance.com",
+  "via": "clearbit",
+  "org": "Bankers Toolbox Inc., d/b/a Abrigo Inc.",
+  "ts": "2026-12-21"
+ },
+ "mdcare vision infonet": {
+  "domain": "mdcareservices.com",
+  "via": "clearbit",
+  "org": "MDCARE Vision Infonet",
+  "ts": "2026-12-21"
+ },
+ "424": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #424",
+  "ts": "2026-12-21"
+ },
+ "423": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #423",
+  "ts": "2026-12-21"
+ },
+ "416": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #416",
+  "ts": "2026-12-21"
+ },
+ "415": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #415",
+  "ts": "2026-12-21"
+ },
+ "414": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #414",
+  "ts": "2026-12-21"
+ },
+ "413": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #413",
+  "ts": "2026-12-21"
+ },
+ "412": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #412",
+  "ts": "2026-12-21"
+ },
+ "411": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #411",
+  "ts": "2026-12-21"
+ },
+ "410": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #410",
+  "ts": "2026-12-21"
+ },
+ "409": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #409",
+  "ts": "2026-12-21"
+ },
+ "408": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #408",
+  "ts": "2026-12-21"
+ },
+ "407": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #407",
+  "ts": "2026-12-21"
+ },
+ "406": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #406",
+  "ts": "2026-12-21"
+ },
+ "405": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #405",
+  "ts": "2026-12-21"
+ },
+ "somerset academy of las vegas las vegas nevada": {
+  "domain": "somersetacademyoflasvegas.com",
+  "via": "clearbit",
+  "org": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
+  "ts": "2026-12-21"
  }
 }

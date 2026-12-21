@@ -1466,5 +1466,9 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43841.pdf": {
   "excerpt": "On November 2, 2026, we determined that some of your information may have been involved in an incident involving unauthorized access to certain employee accounts. We immediately engaged outside counsel and a leading cybersecurity ¿UP\u0003WR\u0003LQYHVWLJDWH\u0011\u00037KH\u0003LQYHVWLJDWLRQ\u0003GHWHUPLQHG\u0003WKDW\u0003DQ\u0003XQDXWKRUL]HG\u0003WKLUG\u0003SDUW\\\u0003JDLQHG\u0003DFFHVV\u0003WKURXJK\u0003VRFLDO\u0003HQJLQHHULQJ\u0011\u0003 :LWK\u0003WKDW\u0003DFFHVV\u000f\u0003WKH\u0003XQDXWKRUL]HG\u0003WKLUG\u0003SDUW\\\u0003ZDV\u0003DEOH\u0003WR\u0003GRZQORDG\u0003FHUWDLQ\u0003¿OHV\u0011\u0003:H\u0003WRRN\u0003VWHSV\u0003WR\u0003FRQWDLQ\u0003WKH\u0003LQFLGHQW\u000f\u0003 LQFOXGLQJ\u0003UHYRNLQJ\u0003WKH\u0003FRPSURPLVHG\u0003DFFRXQWV¶\u0003DFFHVV\u0011\u00037KH\u0003LQYHVWLJDWLRQ\u0003IRXQG\u0003QR\u0003RQJRLQJ\u0003HYLGHQFH\u0003RI\u0003DQ\\\u0003XQDXWKRUL]HG\u0003 DFWLY",
   "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43785.pdf": {
+  "excerpt": "On or about October 7, 2025, we identified potentially suspicious activity on our network environment and immediately initiated an investigation with the assistance of cybersecurity experts. That investigationdetermined that some of our files may have beenaccessedand/or acquired without authorization during the event. Following a thorough review of the impacted files which recently concluded, we learned that certain individuals' personal information may have been involved andundertookeffortstoidentifyappropriatecontactinformationforpurposesofprovidingnotice.We completedthoseeffortsonOctober5,2",
+  "domain": ""
  }
 }
