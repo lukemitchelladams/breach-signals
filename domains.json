@@ -2625,13 +2625,13 @@
   "domain": "",
   "via": "not found",
   "org": "Networking Technology, Inc.",
-  "ts": "2026-11-21"
+  "ts": "2026-12-22"
  },
  "csx": {
   "domain": "",
   "via": "not found",
   "org": "CSX",
-  "ts": "2026-11-21"
+  "ts": "2026-12-22"
  },
  "thehomemag norcal": {
   "domain": "thehomemag.com",
@@ -5169,7 +5169,7 @@
   "domain": "",
   "via": "not found",
   "org": "OPN Healthcare, Inc.",
-  "ts": "2026-11-21"
+  "ts": "2026-12-22"
  },
  "bausch health companies": {
   "domain": "bauschhealth.com",
@@ -7858,5 +7858,89 @@
   "via": "clearbit",
   "org": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
   "ts": "2026-12-21"
+ },
+ "solace health medical group": {
+  "domain": "solacehealth.com",
+  "via": "clearbit",
+  "org": "Solace Health Medical Group, Inc.",
+  "ts": "2026-12-22"
+ },
+ "premier medical laboratory": {
+  "domain": "premiermedicalassociatespc.com",
+  "via": "clearbit",
+  "org": "Premier Medical Laboratory, Inc",
+  "ts": "2026-12-22"
+ },
+ "anderson industrial engines": {
+  "domain": "ai-engines.com",
+  "via": "clearbit",
+  "org": "Anderson Industrial Engines Co., Inc.",
+  "ts": "2026-12-22"
+ },
+ "9": {
+  "domain": "",
+  "via": "not found",
+  "org": "Company #9",
+  "ts": "2026-12-22"
+ },
+ "castle biosciences": {
+  "domain": "castlebiosciences.com",
+  "via": "clearbit",
+  "org": "Castle Biosciences, Inc.",
+  "ts": "2026-12-22"
+ },
+ "spring run golf club": {
+  "domain": "springrun.com",
+  "via": "clearbit",
+  "org": "Spring Run Golf Club",
+  "ts": "2026-12-22"
+ },
+ "ahcc": {
+  "domain": "",
+  "via": "not found",
+  "org": "AHCC",
+  "ts": "2026-12-22"
+ },
+ "lon smith roofing": {
+  "domain": "",
+  "via": "not found",
+  "org": "Lon Smith Roofing",
+  "ts": "2026-12-22"
+ },
+ "alphasense": {
+  "domain": "alpha-sense.com",
+  "via": "clearbit",
+  "org": "AlphaSense",
+  "ts": "2026-12-22"
+ },
+ "delek us energy": {
+  "domain": "delekus.com",
+  "via": "clearbit",
+  "org": "Delek US Energy",
+  "ts": "2026-12-22"
+ },
+ "international litigation services": {
+  "domain": "litigationservicesofamerica.com",
+  "via": "clearbit",
+  "org": "International Litigation Services",
+  "ts": "2026-12-22"
+ },
+ "christ clinic": {
+  "domain": "christclinickaty.org",
+  "via": "clearbit",
+  "org": "Christ Clinic",
+  "ts": "2026-12-22"
+ },
+ "rolls royce north america": {
+  "domain": "rolls-royce.com",
+  "via": "clearbit",
+  "org": "Rolls-Royce North America",
+  "ts": "2026-12-22"
+ },
+ "vimo": {
+  "domain": "vimocasas.com",
+  "via": "clearbit",
+  "org": "Vimo",
+  "ts": "2026-12-22"
  }
 }
