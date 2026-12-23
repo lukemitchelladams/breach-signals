@@ -7942,5 +7942,53 @@
   "via": "clearbit",
   "org": "Vimo",
   "ts": "2026-12-22"
+ },
+ "chesterfield township police department": {
+  "domain": "chesterfieldpolice.org",
+  "via": "clearbit",
+  "org": "Chesterfield Township Police Department",
+  "ts": "2026-12-23"
+ },
+ "neurocrine biosciences": {
+  "domain": "neurocrine.com",
+  "via": "clearbit",
+  "org": "Neurocrine Biosciences, Inc",
+  "ts": "2026-12-23"
+ },
+ "pollak food medical distributors": {
+  "domain": "pollakdist.com",
+  "via": "clearbit",
+  "org": "Pollak Food & Medical Distributors",
+  "ts": "2026-12-23"
+ },
+ "myschoolworx": {
+  "domain": "myschoolworx4orphans.org",
+  "via": "clearbit",
+  "org": "MySchoolWorx",
+  "ts": "2026-12-23"
+ },
+ "columbus mckinnon": {
+  "domain": "",
+  "via": "not found",
+  "org": "Columbus McKinnon",
+  "ts": "2026-12-23"
+ },
+ "brookdale senior living": {
+  "domain": "brookdale.com",
+  "via": "clearbit",
+  "org": "Brookdale Senior Living",
+  "ts": "2026-12-23"
+ },
+ "axiscare": {
+  "domain": "axiscare.com",
+  "via": "clearbit",
+  "org": "AxisCare",
+  "ts": "2026-12-23"
+ },
+ "solace health": {
+  "domain": "solacehealth.com",
+  "via": "clearbit",
+  "org": "Solace Health",
+  "ts": "2026-12-23"
  }
 }

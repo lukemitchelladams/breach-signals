@@ -7365,7 +7365,7 @@
   "ts": "2026-12-15"
  },
  "2428392 dba fye": {
-  "ts": "2026-12-15"
+  "ts": "2026-12-23"
  },
  "backloggd": {
   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQVJRdlRjTXFwNGhlNDZUNmxCdWowblZqUUFjUDFxZXRlbzNXSU9JeTllblNhZEhoRldrMEJSaHp6UVdfdzJ3Qkd2YjJDRjJYY25LLXE4NF9MM1I5Znd2Z3Vua2RVTmdjZlZUbENDYjZyeTlLd1VFZUl6Y3BCY1dvLWJMbVNzQQ?oc=5",
@@ -7374,7 +7374,10 @@
   "ts": "2026-12-15"
  },
  "jiva health": {
-  "ts": "2026-12-15"
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80R2RsS1Y4Nk1laW1COURJRDRhd1h6djZzOGtad0J0VHJWLVRGaWxsZjlaTGpDMjd4V2lsZDJjOW05YXRmWmZpSGRuSHRnU2MwcTRZNUt5SHJwLXl6eXpWb28yNGoxT21a?oc=5",
+  "title": "Jiva Health Data Breach - Federman & Sherwood",
+  "date": "2026-12-21",
+  "ts": "2026-12-23"
  },
  "blank rome llp": {
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzRINFJBTnNkdzFYWDIySFllQ3NrcTkyNU5Hc1BuaWVPcGxXZXZUZUpxX0xVU2d5eUdzVjNaRk1TdGU0V3dMOUZEZkFvanVoczgtLURvVTlDWS13WTFBcmtCTUJUalBzUlkzQ1Z4eElfSjVNRlY0aXEtVUdTc3BmVlF3a1l6b1RkUXlGUEFrSDdKNjhaUEtjWVBVWWdVQ05ZUklhQWlVOA?oc=5",
@@ -7383,7 +7386,7 @@
   "ts": "2026-12-15"
  },
  "ramar foods": {
-  "ts": "2026-12-15"
+  "ts": "2026-12-23"
  },
  "mortenson": {
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzFyUlNMZnM0WWVSMkl1ZExuV05aVGxCc3N1czR5NXAwOXlFMXRiVFg0WGd0TnRtTV9LR3A4YWVCaDJaZ3ZrU0xGTF9rNVFId0xqNHVBX0laR2dJVEVMei1mcmxjZ2NVbUxubndqcmM3YnZQNmFaNE03cWxDbzRHbXRzVHd0R3dqbTV3aTNnbw?oc=5",
@@ -8260,5 +8263,131 @@
   "title": "About 41,000 Nevada Health Link customers impacted as Vimo investigates data breach - KRXI2",
   "date": "2026-12-18",
   "ts": "2026-12-22"
+ },
+ "chesterfield township police department": {
+  "ts": "2026-12-23"
+ },
+ "neurocrine biosciences": {
+  "ts": "2026-12-23"
+ },
+ "bridgeway data breach": {
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52OWQxNmEtRGpoZWlOVF9mVlhmTFY0bnJ4ajJ5aUJhZFp5eVNON01keDZvSVRFaFlpX1RDanpjVWtvbzVtWTVITEFPdVVjcHcwSFRSRWxFTkszdDdGNXlfX3VLVUVSbVBvYnk0cGM1bVhJQ1hQVFRLSDN0anVXR2M?oc=5",
+  "title": "Bridgeway Data Breach Exposes Social Security Numbers - Claim Depot",
+  "date": "2026-07-27",
+  "ts": "2026-12-23"
+ },
+ "little otter health": {
+  "ts": "2026-12-23"
+ },
+ "wellthy": {
+  "ts": "2026-12-23"
+ },
+ "freedom mortgage": {
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMlEzRHZpelFoamR2WkZhc1BkWEd6OU9RU0hMXzRMSWRUYjlRbzVuRUdpajJ3UldwV2hWVWxyN3AzX1VYOFNCVlVKRVZ2bFRXZ1pWR3A1c2U2eWlMd0Q2N0VJaC0tVzc5UjJ3bEt5VmpPa0JLTmFqRWs1QVFDbmstYkswM2hkczlDV1pGTmdnZFZBSFVNRVRXR0hYMERUcWo5MjVz?oc=5",
+  "title": "Freedom Mortgage settles FLSA suit with call center workers - National Mortgage News",
+  "date": "2026-05-12",
+  "ts": "2026-12-23"
+ },
+ "coyote logistics": {
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0doR0FtNTFxa055OTdTMjFHdXRoWk5uWmFPTnNFbks5UlFGUGsxTXFpNXF0TjNxaXJRYWlnRmtJNlVqNm53YU5NdHE4Ukd0dmVFR1NmUUEySGl1b0Y2Ny1sbGNDYm82dW5oV1NBZnhvUndxQU9kc1h1Q2NEU3FJOWppckNUX3BaMHJ3S0piSF9UYTM2UjJFb2owcVk5VmZnTk5ZbENweE83SXA2OTlleGVpMA?oc=5",
+  "title": "For UPS, Coyote purchase is all about smoothing out the network wrinkles - DC Velocity",
+  "date": "2015-07-30",
+  "ts": "2026-12-23"
+ },
+ "thomson linear": {
+  "ts": "2026-12-23"
+ },
+ "saia": {
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04S08tQnNEX3p6Ri1OSWtRb3pJV3pzNVItNUdHamF5ZkktVXFtNDZMUVU5REF5TFZtNlU1TjhpMW1Ic3VMdTNEUGU1ZnZWbUZudnJ2c20wRGpnUjhXbl9ETmJ1VFZsbWZxblUwWC1PUEhIRkRJQmc?oc=5",
+  "title": "Saia Data Breach? Attorneys Investigate Hackers' Claims - ClassAction.org",
+  "date": "2026-12-03",
+  "ts": "2026-12-23"
+ },
+ "commonspirit health": {
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNG1aaEdaQVVIVkM4TzdrUnhFaFRrYWJvOTU2MXV1bVN6WDFDRkR4eHJ5Sy1FOFhpZkkyak5WWHpIVVh0NmdqRWQ3S0ZkSDI3OUcteUlZY2pfRkRHNU9oV1NucC1VUHN6ekdoMWNDeUlpWllRdkNzM0xMalY0SlNaZEo2VkRqZw?oc=5",
+  "title": "CommonSpirit Health Patients Affected by Vendor Data Breach - The HIPAA Journal",
+  "date": "2026-03-17",
+  "ts": "2026-12-23"
+ },
+ "pitt ohio": {
+  "ts": "2026-12-23"
+ },
+ "meundies": {
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaXY1LWZoQld2OFlJaWd0aTVlZy1ITnU3b3Z4eU4wYlcxRDZqdEFZbkVWNnYzZ3lVVTdtQjF3T0JBbl9MeXBtTklxdTVCQlc5emVmXzhMM0x0YUlRUXh5bEVaaGRwZkVjN0tIQ3lndEVBVUMteU1SMWtTNHBJRkF5aDNhaGQ1STA4aXdLR3F1aXkxSlNkTlhxakxCVE81U1FZR0pSZHppbEhuZl9OdkhjYk56MG80enVwRUt1RC1CT2NmMVRHOTg4UEkzTVV2ZV82ckg2Nl9icWVXSGkwWmJ1Wm1peTdaUQ?oc=5",
+  "title": "MeUndies class action alleges tracking technologies shared consumer data with tech giants - Top Class Actions",
+  "date": "2026-07-10",
+  "ts": "2026-12-23"
+ },
+ "protective life": {
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRlRiSUJBa04yWXJWNEJoU3VQRkFSejd6VVFCZzlpa3RqbUhyTXBsV0g3ZHFfcVF1REctbzJuZWdacVItMzJsYktvUVdnYmtGcWRXRFVVM1FGNVVQNW9TQTJ3VnZOa3ZMMzRQdVdzZHpJYS02UEg0NzVUdkdPcDBWS21lZzJIQUdudmIteFNZYW8zbXFfNElPOWxLS3hENG5TTDFURWdsVQ?oc=5",
+  "title": "McHugh v. Protective Life Insurance Company - Legal 500",
+  "date": "2026-12-16",
+  "ts": "2026-12-23"
+ },
+ "ascendlaboratories com": {
+  "ts": "2026-12-23"
+ },
+ "dcwater com": {
+  "ts": "2026-12-23"
+ },
+ "1 800accountant": {
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GZ1FVNjlaVm9FcG9lbnlHVkZfLW5jdmZ6TXBUcTQyb21CUVI5WlRoYmRkNk9tQl9Oc0lQbElBbmc3RnJmRGVMWUdoaDNjcjk4QjE0Y0o3MWhudjJxVGUzRkMtaXRjX1lXZHRKTQ?oc=5",
+  "title": "1-800Accountant will resolve 70% of inquiries with Agentforce. - Salesforce",
+  "date": "2025-02-20",
+  "ts": "2026-12-23"
+ },
+ "opus packaging": {
+  "ts": "2026-12-23"
+ },
+ "mfrc org": {
+  "ts": "2026-12-23"
+ },
+ "habitat org": {
+  "ts": "2026-12-23"
+ },
+ "blauer": {
+  "ts": "2026-12-23"
+ },
+ "northwest group": {
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRWwwUXFHckk3RGltUEQ3U0MxWHBsTmpaa1FZbWNUR2Juc0haanQ3RXR3SlF4TkhJVlRWZTRqWGo4RlkxUWtNRlFSNkl2OE5fRnZPMUhQYm9WMnlGbThOcGUxTFc3d2VlcDBjY2JOTWRJWnZTZWNETjJGaWJMZ0Y2N1ZMRFpxTDdUd3BNQW5CWGNYMXB6Zmd2eVJLV3A5RmlxX0tCa0FiVmlyQ1VZVXdzekVVNVFqYWJyMEVfeFFvREdUbUZGTHRn?oc=5",
+  "title": "Customer data in 2 state health exchanges was ‘exposed’ after cyberattack hit tech vendor - MyNorthwest.com",
+  "date": "2026-12-18",
+  "ts": "2026-12-23"
+ },
+ "rco services": {
+  "ts": "2026-12-23"
+ },
+ "pollak food medical distributors": {
+  "ts": "2026-12-23"
+ },
+ "douglascounty ne gov": {
+  "ts": "2026-12-23"
+ },
+ "myschoolworx": {
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CREFrSE9PUXg0WUJPbzQ5ZE1LNHV6emNyN201NEYwWm5FWkdCSnBlMF9uVnNkZGE0WUZfQy03Rm5kZGNOVnNCaThJY2VPSUl0ekxVdURTMDRVRTJVdDNnZERpX0JRU1N4ZkxZ?oc=5",
+  "title": "MySchoolWorx Data Breach: Students, Parents and Guardians Impacted - Claim Depot",
+  "date": "2026-12-23",
+  "ts": "2026-12-23"
+ },
+ "columbus mckinnon": {
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWkpYU2lPYlFIVW8zZ2dvaEctbnpCczh1VU45MUxiSFMxRDdWUkFJelpiLXZQZEJOTm4tR1dkTVhEamFXQnpkclFrZzd1N0h5VVV4RkpOSHdYUjhZX2JhbmU0dWRPTGdSTFVGdVpCclZtYmJHbE1PcWlKb3YtNS1nQ1BnUWprV3FpekZuX1k3V2J5SUF2dVE?oc=5",
+  "title": "Columbus McKinnon Reports Dec. 3 Cybersecurity Breach - kalkine.com",
+  "date": "2026-12-10",
+  "ts": "2026-12-23"
+ },
+ "brookdale senior living": {
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ1ZHSktLUjc1aW5tUnMwb1ZDV1hsZTVsbEJTeG1QZThVd09hZHp2dHBMZEd1aDg2X2tsMFJFR0I1OW10QTVxMWNNNG5aWWl0aDNmUFk1Tm1HYS1ZbXFvNUV3Z1d5TXdPSDRITUVmNnZ0Z1NPVXRXYWY2RTQ2aUNRN0ItNDFqTzZ4dUduT3BrRHhwTno0NlJ5VEZaVW1DREN1QXI1eUFqVUpTR0FhbENwV2NEbXFlVDd1SWE0TWxoTQ?oc=5",
+  "title": "Brookdale Senior Living implements security enhancements following data breach - McKnight's Senior Living",
+  "date": "2026-12-23",
+  "ts": "2026-12-23"
+ },
+ "axiscare": {
+  "ts": "2026-12-23"
+ },
+ "solace health": {
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlh2bmtTNUoxNG9RVXhyeWk0VVdwY2FibDNzUWg0S2JBUnpnMnV4X2ljWTVqajJiZW1faGJpcEtBem40bkp1R19FOGJnbDF3VTJ0RFprakNKdkJOdTkzMHJrZkRvY2hxTlc3My1MRjBURGpwM3ZPdkYwWUs5dGgxOEpnOTgxcnpIVGFYQzVFN2JCTEU?oc=5",
+  "title": "Top digital health funding: Solace Health secures $130M - Modern Healthcare",
+  "date": "2026-02-10",
+  "ts": "2026-12-23"
  }
 }
