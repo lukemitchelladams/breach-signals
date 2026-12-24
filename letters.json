@@ -1470,5 +1470,37 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43785.pdf": {
   "excerpt": "On or about October 7, 2025, we identified potentially suspicious activity on our network environment and immediately initiated an investigation with the assistance of cybersecurity experts. That investigationdetermined that some of our files may have beenaccessedand/or acquired without authorization during the event. Following a thorough review of the impacted files which recently concluded, we learned that certain individuals' personal information may have been involved andundertookeffortstoidentifyappropriatecontactinformationforpurposesofprovidingnotice.We completedthoseeffortsonOctober5,2",
   "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Aldrich%20Services%20LLP%20-%20Sample%20notice.pdf": {
+  "excerpt": "Aldrich became aware of suspicious activity related to an Aldrich employee email account. In response, steps were taken to secure the account, confirm the security of the email environment, and conduct a comprehensive investigation to determine what may have happened. The investigation determined that the account was accessed by an unknown individual from August 22, 2026 to August 23, 2026. A diligent review of the potentially impacted data was then performed to identify any sensitive information. Aldrich has taken steps to notify potentially impacted parties as information became available. O",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44515.pdf": {
+  "excerpt": "Guitar Center identified a data security incident that may have resulted in unauthorized access to your personal and payment card information. Based on our investigation to date, the unauthorized access occurred on November 27, 2026. Immediately upon becoming aware of the incident, we initiated an investigation and engaged leading cybersecurity experts to assess the nature, scope, and potential impact of the incident. We have also taken steps to contain the incident and protect your information from further unauthorized access, including taking the affected system offline, rotating keys and cr",
+  "domain": ""
+ },
+ "https://oag.ca.gov/system/files/Sample%20Notice%20Letters_1.pdf": {
+  "excerpt": "On June 15, 2026, we were informed that Klue, a widely used third-party software provider, was the victim of a cyber incident. The Klue incident affected many organizations, including ours. Based on information from Klue, and our own investigation, on one day (June 11, 2026), a third party, using credentials obtained from Klue, accessed a part of Benefitfocus' Salesforce environment. The incident affected Salesforce, which we use to store customer support related interactions, including customer service inquiries from individuals, employers, and insurance companies.",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43186.pdf": {
+  "excerpt": "On March 28, 2026, Hasbro identified a security incident involving its network. Hasbro promptly took steps to secure its environment, including taking potentially impacted systems offline, notifying law enforcement, and engaging external forensic specialists to assist with the investigation. Hasbro's investigation determined that an unauthorized actor obtained valid credentials through a vishing and social engineering campaign and accessed certain Hasbro systems between March 27 and March 28, 2026. Hasbro's investigation also determined that, on or about April 3, 2026, a separate unauthorized ",
+  "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44621.pdf": {
+  "excerpt": "On October 23, 2026, we became aware of suspicious activity on our network. We promptly stopped the unauthorized access and began an investigation. Through our investigation, we determined that an unauthorized party using AI tools accessed on October 23 part of our computer systems and gained access to Vagaro account information. On, December 7th, 2026, our investigation concluded and we determined that the unauthorized party also obtained a file containing login credentials. To date, we have no evidence that your information has been misused.",
+  "domain": "vagaro.com"
+ },
+ "https://oag.ca.gov/system/files/Sample_Notification_Letter.pdf": {
+  "excerpt": " PO Box 1009 Essex, MA 01929 (800) 457-9932 Date: December 19, 2026 Re: Notice of Data Breach NOTICE OF DATA BREACH We are writing to inform you of a security incident involving Payway, Inc. (\"Payway\" or the \"Company\") and certain partners that may have affected some of your personal information. We want you to understand what happened, the steps we have taken to address this issue, and additional steps that can be taken to protect your personal information. What Happened? Beginning at 4:58 am E",
+  "domain": "payway.com"
+ },
+ "https://oag.ca.gov/system/files/Notice%20of%20Data%20Breach_9.pdf": {
+  "excerpt": "On December 7, 2026, our security team detected unauthorized access to part of our database. As soon as we found it, we started our internal incident response to contain the risk and assess its scope. Our investigation found that the unauthorized access took place between December 6 and December 7. What information was involved Based on our internal investigation so far, the information affected is the registration information of your WeDevote Bible app account, specifically: • your email address and/or phone number; • your account login password. Login passwords are stored as encrypted hashes",
+  "domain": "wedevote.com"
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44579.pdf": {
+  "excerpt": "Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more about Telerik Document Processing Libraries licensing https://prgress.co/3PwQMut ",
+  "domain": ""
  }
 }

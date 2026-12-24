@@ -2763,13 +2763,13 @@
   "domain": "",
   "via": "not found",
   "org": "Deposition Solutions, LLC",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "summit school district": {
   "domain": "",
   "via": "not found",
   "org": "Summit School District",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "ancestral medicine": {
   "domain": "ancestralmedicine.org",
@@ -2781,7 +2781,7 @@
   "domain": "",
   "via": "not found",
   "org": "Deposition Solutions, LLC d/b/a Lexitas",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "dorsata": {
   "domain": "dorsata.com",
@@ -2793,7 +2793,7 @@
   "domain": "",
   "via": "not found",
   "org": "Toyo Tire Holdings of Americas Inc.",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "alma family services": {
   "domain": "almafamilyservices.org",
@@ -5265,7 +5265,7 @@
   "domain": "",
   "via": "not found",
   "org": "VHV Company",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "self insured services d b a benefit coordinators": {
   "domain": "selfinsured.org",
@@ -5277,7 +5277,7 @@
   "domain": "",
   "via": "not found",
   "org": "Chenango County Behavioral Health Services",
-  "ts": "2026-11-23"
+  "ts": "2026-12-24"
  },
  "lowell foods": {
   "domain": "lowellinternational.com",
@@ -7990,5 +7990,29 @@
   "via": "clearbit",
   "org": "Solace Health",
   "ts": "2026-12-23"
+ },
+ "consumer portfolio services": {
+  "domain": "consumerportfolio.com",
+  "via": "clearbit",
+  "org": "Consumer Portfolio Services, Inc.",
+  "ts": "2026-12-24"
+ },
+ "university hospitals health system": {
+  "domain": "uhhospitals.org",
+  "via": "clearbit",
+  "org": "University Hospitals Health System",
+  "ts": "2026-12-24"
+ },
+ "fowler financial group": {
+  "domain": "",
+  "via": "not found",
+  "org": "Fowler Financial Group",
+  "ts": "2026-12-24"
+ },
+ "ardagh financial": {
+  "domain": "ardaghgroup.com",
+  "via": "clearbit",
+  "org": "Ardagh Financial",
+  "ts": "2026-12-24"
  }
 }
