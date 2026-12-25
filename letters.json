@@ -1502,5 +1502,9 @@
  "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA44579.pdf": {
   "excerpt": "Thank you for using version 2025.4.1104.462 of Telerik Document Processing Libraries. Access to the latest updates and support requires a valid license. Renew your license and download a new license key. Learn more about Telerik Document Processing Libraries licensing https://prgress.co/3PwQMut ",
   "domain": ""
+ },
+ "https://agportal-s3bucket.s3.amazonaws.com/databreach/BreachA43016.pdf": {
+  "excerpt": "On October 18, 2025, MedImpact identified unauthorized activity within certain systems in its environment. Upon discovery, MedImpact promptly took steps to secure the affected systems, notified law enforcement and engaged cybersecurity experts to assist with the investigation and response. As part of its investigation, MedImpact conducted a detailed review of all data potentially impacted by the incident to match potentially impacted data with the appropriate MedImpact client, as MedImpact is a HIPAA business associate to its covered entity clients. MedImpact concluded its investigation on Jul",
+  "domain": ""
  }
 }
